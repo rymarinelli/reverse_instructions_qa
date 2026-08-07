@@ -1,7 +1,7 @@
 # reverse_instructions_qa
 
 Code and results for **"Model Interrogation: A Reverse Instruction
-Approach"** (NLDL 2027 submission #42) — benchmarking QA and retrieval in
+Approach"** (NLDL 2027 submission) — benchmarking QA and retrieval in
 Norwegian news.
 
 ## Reproducing the paper
