@@ -1,0 +1,2 @@
+model,corpus,queries,mrr,recall@1,recall@5,recall@10,embed_s,search_s
+nb-sbert,30300,30300,0.19,0.1427,0.2523,0.3032,2047.3,4.38

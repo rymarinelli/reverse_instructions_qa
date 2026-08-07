@@ -1,0 +1,4 @@
+model,corpus,queries,mrr,recall@1,recall@5,recall@10,embed_s,search_s
+nb-sbert,353,472,0.7042,0.6398,0.7881,0.8581,0.1,0.25
+pplx-embed-0.6b,353,472,0.832,0.7775,0.9004,0.9343,0.0,0.01
+pplx-embed-0.6b-norquad-tuned,353,472,0.8542,0.8051,0.9153,0.947,459.7,0.0

@@ -1,0 +1,20 @@
+{
+  "dataset": "zrmarine/vg-rag-benchmark",
+  "generated_at": "2026-08-03T05:51:10.909892+00:00",
+  "top_k": 10,
+  "results": [
+    {
+      "model": "nb-sbert",
+      "num_corpus": 30300,
+      "num_queries": 30300,
+      "embed_seconds": 2047.333246401,
+      "search_seconds": 4.383789505000095,
+      "mrr": 0.19000999266593235,
+      "recall_at_k": {
+        "1": 0.1427062706270627,
+        "5": 0.25234323432343236,
+        "10": 0.30316831683168316
+      }
+    }
+  ]
+}

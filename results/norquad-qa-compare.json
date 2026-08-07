@@ -1,0 +1,1243 @@
+{
+  "dataset": "norquad:validation",
+  "generator_model": "claude-sonnet-5",
+  "generated_at": "2026-08-03T03:54:57.638354+00:00",
+  "results": [
+    {
+      "strategy": "closed-book",
+      "num_questions": 30,
+      "mean_exact_match": 0.0,
+      "mean_f1": 0.15162066004171268,
+      "seconds": 58.1333186559998,
+      "examples": [
+        {
+          "query_id": "1_6_6",
+          "question": "Hvilke land får delta i Eurovision Song Contest?",
+          "prediction": "Land som er medlemmer av **European Broadcasting Union (EBU",
+          "references": [
+            "medlemslandene i Den europeiske kringkastingsunion"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "583_2658_2666",
+          "question": "Hvorfor satte Trump seg på bakbeina under G7-toppmøtet i fjor?",
+          "prediction": "",
+          "references": [
+            "fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "126_991_992",
+          "question": "Hva er temperaturen på overflaten til Venus?",
+          "prediction": "Ca. 465 °C",
+          "references": [
+            "740 K (467 °C)"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.28571428571428575
+        },
+        {
+          "query_id": "146_749_757",
+          "question": "Hvem havnet på fjerde plass etter verdenscuprennet i Canmore?",
+          "prediction": "",
+          "references": [
+            "Lars Helge Birkeland"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "230_2868_1487",
+          "question": "Hvordan endte det første settet mot Bryl og Fijalek?",
+          "prediction": "Jeg har ikke nok informasjon om hvilken kamp eller turnering du refererer til. Kan du gi mer kontekst (f.eks. hvilken turnering, h",
+          "references": [
+            "23-21"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "475_1969_1971",
+          "question": "Hvem snakket Astrup med på tirsdag?",
+          "prediction": "Jeg beklager, men jeg har ikke tilgang til spesifikk kontekst eller informasjon om hvem Astrup snakket med på tirsdag. Kan du g",
+          "references": [
+            "Klassekampen"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "80_623_624",
+          "question": "Når var slaget ved Ligny?",
+          "prediction": "16. juni 1815",
+          "references": [
+            "Den 16. juni 1815"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "480_1999_2002",
+          "question": "Hva heter samboeren til Amanda Lind?",
+          "prediction": "",
+          "references": [
+            "Björn Ola Lind"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "204_1546_1547",
+          "question": "Hva representerer Dovre i norsk eventyrtradisjon?",
+          "prediction": "I norsk eventyrtradisjon representerer Dovre grensen mellom det kjente/sivilisasjon og villmarken/troll- og trollskapens rike – et sted for",
+          "references": [
+            "det eldgamle og trolske"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.1818181818181818
+        },
+        {
+          "query_id": "674_3873_3727",
+          "question": "Hvilken tidligere justisminister ble kritisert av Jonas Gahr Støre?",
+          "prediction": "",
+          "references": [
+            "Sylvi Listhaug"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "99_766_767",
+          "question": "Hvilket år døde Karl Martell?",
+          "prediction": "Karl Martell døde i 741.",
+          "references": [
+            "741"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.33333333333333337
+        },
+        {
+          "query_id": "207_1566_1567",
+          "question": "Hvilke eksempler har vi på talende våpen i norske kommunevåpen?",
+          "prediction": "",
+          "references": [
+            "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "474_1960_1962",
+          "question": "Hvorfor har Bane Nor tegnet et tredje alternativ for traseen mellm Råde og Fredrikstad?",
+          "prediction": "",
+          "references": [
+            "Det er bløtt i Østfold. Veldig bløtt. Noen steder er det også nesten umulig å finne fast grunn"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "79_618_619",
+          "question": "Hvem ble av Sveriges riksdag utnevnt til tronfølger etter kong Karl XIII?",
+          "prediction": "Jean Baptiste Bernadotte (senere Karl XIV Johan)",
+          "references": [
+            "Jean Baptiste Bernadotte"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.6
+        },
+        {
+          "query_id": "555_2462_2470",
+          "question": "Når sier Morten Augensen at søket kan fortsette?",
+          "prediction": "",
+          "references": [
+            "tidligst torsdag morgen"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "302_3137_1758",
+          "question": "Hvordan synes Warholm det er å vinne?",
+          "prediction": "",
+          "references": [
+            "gøy"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "625_2911_2919",
+          "question": "Hvordan har amerikanske vaksinemotstandere forsøkt å påvirke den pågående vaksinasjonskampanjen?",
+          "prediction": "",
+          "references": [
+            "De drukner myndighetenes nettsider med informasjon, materiale kommunikasjonsminister Tupai beskriver som tøys"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "668_3835_3689",
+          "question": "Hvordan tenker Trump han kan omgå konflikten med Kongressen?",
+          "prediction": "Ved å bruke presidentfullmakter",
+          "references": [
+            "ved å erklære unntakstilstand"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.5
+        },
+        {
+          "query_id": "117_915_916",
+          "question": "Hva sammenliknes i BMI?",
+          "prediction": "Vekt og høyde (kroppsvekt i forhold til høyde i annen)",
+          "references": [
+            "vekt og høyde"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.4615384615384615
+        },
+        {
+          "query_id": "80_629_630",
+          "question": "Hva gjorde den syvende koalisjonen etter slaget ved Waterloo?",
+          "prediction": "Den syvende koalisjonen invaderte Frank",
+          "references": [
+            "invaderte Frankrike og gjeninnsatte kong Ludvig XVIII"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.16666666666666666
+        },
+        {
+          "query_id": "188_2653_1270",
+          "question": "Hvordan har den private aktøren Avantor prioritert å bygge i Nydalen?",
+          "prediction": "",
+          "references": [
+            "høyt og tett"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "593_2710_2718",
+          "question": "Hvem er talsperson for Sea Watch?",
+          "prediction": "",
+          "references": [
+            "Giorgia Linardi"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "191_1457_1458",
+          "question": "Når ble Eärnil II valgt til konge av Gondor?",
+          "prediction": "",
+          "references": [
+            "i år 1945 i det tredje tidevervet"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "93_720_721",
+          "question": "Når ble Blodveien bygget?",
+          "prediction": "**Under andre verdenskrig (1942–1945)**",
+          "references": [
+            "under andre verdenskrig"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "150_770_778",
+          "question": "Hva forsikrer Emmanuel Macron om?",
+          "prediction": "Jeg trenger mer kontekst for å kunne svare presist på hva Emmanuel Macron forsikrer om, siden dette kan referere til mange ulike uttalelser",
+          "references": [
+            "at Trump stiller seg bak gruppens tiltak for å bekjempe de pågående skogbrannene i Amazonas"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.10526315789473685
+        },
+        {
+          "query_id": "72_568_569",
+          "question": "Hva kalles Bådø på nordsamisk?",
+          "prediction": "",
+          "references": [
+            "Budejju"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "85_661_662",
+          "question": "Hvem var sekretær i Europabevegelsen fra 1970-1973?",
+          "prediction": "",
+          "references": [
+            "Lie"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "188_2651_1268",
+          "question": "Hvem er nestleder i Nordre Aker bydelsutvalg?",
+          "prediction": "Jeg har ikke oppdatert informasjon om hvem som for øyeblikket er nestleder i Nordre Aker bydelsutvalg i Oslo. Dette k",
+          "references": [
+            "Ingeborg Briseid Kraft"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "114_891_892",
+          "question": "Hvilken leir rømte Vrba og vennen hans fra?",
+          "prediction": "Vrba og vennen hans (Alfréd Wetzler) rømte fra **Auschwitz**.",
+          "references": [
+            "Auschwitz"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.19999999999999998
+        },
+        {
+          "query_id": "203_1541_1542",
+          "question": "Hva kjøpte Francisco Solano López da han var i Europa?",
+          "prediction": "",
+          "references": [
+            "betydelige mengder våpen og forsyninger"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        }
+      ]
+    },
+    {
+      "strategy": "oracle",
+      "num_questions": 30,
+      "mean_exact_match": 0.5666666666666667,
+      "mean_f1": 0.8571243929308445,
+      "seconds": 48.24241568899993,
+      "examples": [
+        {
+          "query_id": "1_6_6",
+          "question": "Hvilke land får delta i Eurovision Song Contest?",
+          "prediction": "Medlemslandene i Den europeiske kringkastingsunion (EBU).",
+          "references": [
+            "medlemslandene i Den europeiske kringkastingsunion"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9090909090909091
+        },
+        {
+          "query_id": "583_2658_2666",
+          "question": "Hvorfor satte Trump seg på bakbeina under G7-toppmøtet i fjor?",
+          "prediction": "Fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans.",
+          "references": [
+            "fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "126_991_992",
+          "question": "Hva er temperaturen på overflaten til Venus?",
+          "prediction": "740 K (467 °C)",
+          "references": [
+            "740 K (467 °C)"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "146_749_757",
+          "question": "Hvem havnet på fjerde plass etter verdenscuprennet i Canmore?",
+          "prediction": "Lars Helge Birkeland",
+          "references": [
+            "Lars Helge Birkeland"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "230_2868_1487",
+          "question": "Hvordan endte det første settet mot Bryl og Fijalek?",
+          "prediction": "23-21",
+          "references": [
+            "23-21"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "475_1969_1971",
+          "question": "Hvem snakket Astrup med på tirsdag?",
+          "prediction": "Klassekampen",
+          "references": [
+            "Klassekampen"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "80_623_624",
+          "question": "Når var slaget ved Ligny?",
+          "prediction": "16. juni 1815",
+          "references": [
+            "Den 16. juni 1815"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "480_1999_2002",
+          "question": "Hva heter samboeren til Amanda Lind?",
+          "prediction": "Björn Ola Lind",
+          "references": [
+            "Björn Ola Lind"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "204_1546_1547",
+          "question": "Hva representerer Dovre i norsk eventyrtradisjon?",
+          "prediction": "Det eldgamle og trolske.",
+          "references": [
+            "det eldgamle og trolske"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "674_3873_3727",
+          "question": "Hvilken tidligere justisminister ble kritisert av Jonas Gahr Støre?",
+          "prediction": "Sylvi Listhaug",
+          "references": [
+            "Sylvi Listhaug"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "99_766_767",
+          "question": "Hvilket år døde Karl Martell?",
+          "prediction": "741",
+          "references": [
+            "741"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "207_1566_1567",
+          "question": "Hvilke eksempler har vi på talende våpen i norske kommunevåpen?",
+          "prediction": "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring.",
+          "references": [
+            "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "474_1960_1962",
+          "question": "Hvorfor har Bane Nor tegnet et tredje alternativ for traseen mellm Råde og Fredrikstad?",
+          "prediction": "Fordi grunnen er veldig bløt, og de vil flytte traséen mot vest hvor det er mer fjell.",
+          "references": [
+            "Det er bløtt i Østfold. Veldig bløtt. Noen steder er det også nesten umulig å finne fast grunn"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.22857142857142856
+        },
+        {
+          "query_id": "79_618_619",
+          "question": "Hvem ble av Sveriges riksdag utnevnt til tronfølger etter kong Karl XIII?",
+          "prediction": "Bernadotte (Karl Johan)",
+          "references": [
+            "Jean Baptiste Bernadotte"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.3333333333333333
+        },
+        {
+          "query_id": "555_2462_2470",
+          "question": "Når sier Morten Augensen at søket kan fortsette?",
+          "prediction": "Tidligst torsdag morgen.",
+          "references": [
+            "tidligst torsdag morgen"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "302_3137_1758",
+          "question": "Hvordan synes Warholm det er å vinne?",
+          "prediction": "Han synes det er alltid gøy å vinne.",
+          "references": [
+            "gøy"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.2222222222222222
+        },
+        {
+          "query_id": "625_2911_2919",
+          "question": "Hvordan har amerikanske vaksinemotstandere forsøkt å påvirke den pågående vaksinasjonskampanjen?",
+          "prediction": "De drukner myndighetenes nettsider med informasjon (materiale ministeren kaller tøys).",
+          "references": [
+            "De drukner myndighetenes nettsider med informasjon, materiale kommunikasjonsminister Tupai beskriver som tøys"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.7272727272727272
+        },
+        {
+          "query_id": "668_3835_3689",
+          "question": "Hvordan tenker Trump han kan omgå konflikten med Kongressen?",
+          "prediction": "Ved å erklære unntakstilstand ved grensen.",
+          "references": [
+            "ved å erklære unntakstilstand"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8
+        },
+        {
+          "query_id": "117_915_916",
+          "question": "Hva sammenliknes i BMI?",
+          "prediction": "Vekt og høyde",
+          "references": [
+            "vekt og høyde"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "80_629_630",
+          "question": "Hva gjorde den syvende koalisjonen etter slaget ved Waterloo?",
+          "prediction": "Koalisjonsstyrkene invaderte Frankrike og gjeninnsatte kong Ludvig XVIII.",
+          "references": [
+            "invaderte Frankrike og gjeninnsatte kong Ludvig XVIII"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9333333333333333
+        },
+        {
+          "query_id": "188_2653_1270",
+          "question": "Hvordan har den private aktøren Avantor prioritert å bygge i Nydalen?",
+          "prediction": "Høyt og tett.",
+          "references": [
+            "høyt og tett"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "593_2710_2718",
+          "question": "Hvem er talsperson for Sea Watch?",
+          "prediction": "Ruben Neugebauer og Giorgia Linardi.",
+          "references": [
+            "Giorgia Linardi"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        },
+        {
+          "query_id": "191_1457_1458",
+          "question": "Når ble Eärnil II valgt til konge av Gondor?",
+          "prediction": "1945 i det tredje tidevervet",
+          "references": [
+            "i år 1945 i det tredje tidevervet"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8333333333333333
+        },
+        {
+          "query_id": "93_720_721",
+          "question": "Når ble Blodveien bygget?",
+          "prediction": "Under andre verdenskrig",
+          "references": [
+            "under andre verdenskrig"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "150_770_778",
+          "question": "Hva forsikrer Emmanuel Macron om?",
+          "prediction": "Emmanuel Macron forsikrer at Trump stiller seg bak G7-landenes tiltak for å bekjempe skogbrannene i Amazonas.",
+          "references": [
+            "at Trump stiller seg bak gruppens tiltak for å bekjempe de pågående skogbrannene i Amazonas"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.7741935483870969
+        },
+        {
+          "query_id": "72_568_569",
+          "question": "Hva kalles Bådø på nordsamisk?",
+          "prediction": "Budejju",
+          "references": [
+            "Budejju"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "85_661_662",
+          "question": "Hvem var sekretær i Europabevegelsen fra 1970-1973?",
+          "prediction": "Haakon Lie",
+          "references": [
+            "Lie"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "query_id": "188_2651_1268",
+          "question": "Hvem er nestleder i Nordre Aker bydelsutvalg?",
+          "prediction": "Ingeborg Briseid Kraft (V)",
+          "references": [
+            "Ingeborg Briseid Kraft"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "114_891_892",
+          "question": "Hvilken leir rømte Vrba og vennen hans fra?",
+          "prediction": "Auschwitz",
+          "references": [
+            "Auschwitz"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "203_1541_1542",
+          "question": "Hva kjøpte Francisco Solano López da han var i Europa?",
+          "prediction": "Betydelige mengder våpen og forsyninger.",
+          "references": [
+            "betydelige mengder våpen og forsyninger"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      ]
+    },
+    {
+      "strategy": "retrieved:nb-sbert",
+      "num_questions": 30,
+      "mean_exact_match": 0.4666666666666667,
+      "mean_f1": 0.5915321715321716,
+      "seconds": 51.69963947699989,
+      "examples": [
+        {
+          "query_id": "1_6_6",
+          "question": "Hvilke land får delta i Eurovision Song Contest?",
+          "prediction": "Medlemslandene i Den europeiske kringkastingsunion (EBU).",
+          "references": [
+            "medlemslandene i Den europeiske kringkastingsunion"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9090909090909091
+        },
+        {
+          "query_id": "583_2658_2666",
+          "question": "Hvorfor satte Trump seg på bakbeina under G7-toppmøtet i fjor?",
+          "prediction": "Fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans.",
+          "references": [
+            "fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "126_991_992",
+          "question": "Hva er temperaturen på overflaten til Venus?",
+          "prediction": "740 K (467 °C)",
+          "references": [
+            "740 K (467 °C)"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "146_749_757",
+          "question": "Hvem havnet på fjerde plass etter verdenscuprennet i Canmore?",
+          "prediction": "Ukjent",
+          "references": [
+            "Lars Helge Birkeland"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "230_2868_1487",
+          "question": "Hvordan endte det første settet mot Bryl og Fijalek?",
+          "prediction": "Ukjent.",
+          "references": [
+            "23-21"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "475_1969_1971",
+          "question": "Hvem snakket Astrup med på tirsdag?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Klassekampen"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "80_623_624",
+          "question": "Når var slaget ved Ligny?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Den 16. juni 1815"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "480_1999_2002",
+          "question": "Hva heter samboeren til Amanda Lind?",
+          "prediction": "Björn Ola Lind",
+          "references": [
+            "Björn Ola Lind"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "204_1546_1547",
+          "question": "Hva representerer Dovre i norsk eventyrtradisjon?",
+          "prediction": "Det eldgamle og trolske.",
+          "references": [
+            "det eldgamle og trolske"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "674_3873_3727",
+          "question": "Hvilken tidligere justisminister ble kritisert av Jonas Gahr Støre?",
+          "prediction": "Sylvi Listhaug",
+          "references": [
+            "Sylvi Listhaug"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "99_766_767",
+          "question": "Hvilket år døde Karl Martell?",
+          "prediction": "741",
+          "references": [
+            "741"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "207_1566_1567",
+          "question": "Hvilke eksempler har vi på talende våpen i norske kommunevåpen?",
+          "prediction": "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring.",
+          "references": [
+            "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "474_1960_1962",
+          "question": "Hvorfor har Bane Nor tegnet et tredje alternativ for traseen mellm Råde og Fredrikstad?",
+          "prediction": "Fordi grunnen er bløt og vanskelig å bygge på, så de flyttet traséen mer mot vest hvor det er mer fjell.",
+          "references": [
+            "Det er bløtt i Østfold. Veldig bløtt. Noen steder er det også nesten umulig å finne fast grunn"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.20512820512820512
+        },
+        {
+          "query_id": "79_618_619",
+          "question": "Hvem ble av Sveriges riksdag utnevnt til tronfølger etter kong Karl XIII?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Jean Baptiste Bernadotte"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "555_2462_2470",
+          "question": "Når sier Morten Augensen at søket kan fortsette?",
+          "prediction": "Ukjent",
+          "references": [
+            "tidligst torsdag morgen"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "302_3137_1758",
+          "question": "Hvordan synes Warholm det er å vinne?",
+          "prediction": "Det er alltid gøy å vinne.",
+          "references": [
+            "gøy"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.2857142857142857
+        },
+        {
+          "query_id": "625_2911_2919",
+          "question": "Hvordan har amerikanske vaksinemotstandere forsøkt å påvirke den pågående vaksinasjonskampanjen?",
+          "prediction": "De drukner myndighetenes nettsider med informasjon/materiale.",
+          "references": [
+            "De drukner myndighetenes nettsider med informasjon, materiale kommunikasjonsminister Tupai beskriver som tøys"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.5555555555555556
+        },
+        {
+          "query_id": "668_3835_3689",
+          "question": "Hvordan tenker Trump han kan omgå konflikten med Kongressen?",
+          "prediction": "Ukjent.",
+          "references": [
+            "ved å erklære unntakstilstand"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "117_915_916",
+          "question": "Hva sammenliknes i BMI?",
+          "prediction": "Vekt og høyde.",
+          "references": [
+            "vekt og høyde"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "80_629_630",
+          "question": "Hva gjorde den syvende koalisjonen etter slaget ved Waterloo?",
+          "prediction": "Koalisjonsstyrkene invaderte Frankrike og gjeninnsatte kong Ludvig XVIII.",
+          "references": [
+            "invaderte Frankrike og gjeninnsatte kong Ludvig XVIII"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9333333333333333
+        },
+        {
+          "query_id": "188_2653_1270",
+          "question": "Hvordan har den private aktøren Avantor prioritert å bygge i Nydalen?",
+          "prediction": "Høyt og tett.",
+          "references": [
+            "høyt og tett"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "593_2710_2718",
+          "question": "Hvem er talsperson for Sea Watch?",
+          "prediction": "Ukjent",
+          "references": [
+            "Giorgia Linardi"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "191_1457_1458",
+          "question": "Når ble Eärnil II valgt til konge av Gondor?",
+          "prediction": "I år 1945 i det tredje tidevervet.",
+          "references": [
+            "i år 1945 i det tredje tidevervet"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "93_720_721",
+          "question": "Når ble Blodveien bygget?",
+          "prediction": "Under andre verdenskrig",
+          "references": [
+            "under andre verdenskrig"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "150_770_778",
+          "question": "Hva forsikrer Emmanuel Macron om?",
+          "prediction": "Ukjent.",
+          "references": [
+            "at Trump stiller seg bak gruppens tiltak for å bekjempe de pågående skogbrannene i Amazonas"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "72_568_569",
+          "question": "Hva kalles Bådø på nordsamisk?",
+          "prediction": "Budejju",
+          "references": [
+            "Budejju"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "85_661_662",
+          "question": "Hvem var sekretær i Europabevegelsen fra 1970-1973?",
+          "prediction": "Ukjent",
+          "references": [
+            "Lie"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "188_2651_1268",
+          "question": "Hvem er nestleder i Nordre Aker bydelsutvalg?",
+          "prediction": "Ingeborg Briseid Kraft (V)",
+          "references": [
+            "Ingeborg Briseid Kraft"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "114_891_892",
+          "question": "Hvilken leir rømte Vrba og vennen hans fra?",
+          "prediction": "Auschwitz",
+          "references": [
+            "Auschwitz"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "203_1541_1542",
+          "question": "Hva kjøpte Francisco Solano López da han var i Europa?",
+          "prediction": "Betydelige mengder våpen og forsyninger.",
+          "references": [
+            "betydelige mengder våpen og forsyninger"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      ]
+    },
+    {
+      "strategy": "retrieved:pplx-embed-0.6b",
+      "num_questions": 30,
+      "mean_exact_match": 0.5,
+      "mean_f1": 0.7059661746503851,
+      "seconds": 59.10079216799977,
+      "examples": [
+        {
+          "query_id": "1_6_6",
+          "question": "Hvilke land får delta i Eurovision Song Contest?",
+          "prediction": "Medlemslandene i Den europeiske kringkastingsunion (EBU).",
+          "references": [
+            "medlemslandene i Den europeiske kringkastingsunion"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9090909090909091
+        },
+        {
+          "query_id": "583_2658_2666",
+          "question": "Hvorfor satte Trump seg på bakbeina under G7-toppmøtet i fjor?",
+          "prediction": "Fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans.",
+          "references": [
+            "fordi Canadas statsminister Justin Trudeau kritiserte handelspolitikken hans"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "126_991_992",
+          "question": "Hva er temperaturen på overflaten til Venus?",
+          "prediction": "740 K (467 °C)",
+          "references": [
+            "740 K (467 °C)"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "146_749_757",
+          "question": "Hvem havnet på fjerde plass etter verdenscuprennet i Canmore?",
+          "prediction": "Lars Helge Birkeland",
+          "references": [
+            "Lars Helge Birkeland"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "230_2868_1487",
+          "question": "Hvordan endte det første settet mot Bryl og Fijalek?",
+          "prediction": "Ukjent.",
+          "references": [
+            "23-21"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "475_1969_1971",
+          "question": "Hvem snakket Astrup med på tirsdag?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Klassekampen"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "80_623_624",
+          "question": "Når var slaget ved Ligny?",
+          "prediction": "16. juni 1815",
+          "references": [
+            "Den 16. juni 1815"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "query_id": "480_1999_2002",
+          "question": "Hva heter samboeren til Amanda Lind?",
+          "prediction": "Björn Ola Lind",
+          "references": [
+            "Björn Ola Lind"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "204_1546_1547",
+          "question": "Hva representerer Dovre i norsk eventyrtradisjon?",
+          "prediction": "Det eldgamle og trolske.",
+          "references": [
+            "det eldgamle og trolske"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "674_3873_3727",
+          "question": "Hvilken tidligere justisminister ble kritisert av Jonas Gahr Støre?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Sylvi Listhaug"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "99_766_767",
+          "question": "Hvilket år døde Karl Martell?",
+          "prediction": "741",
+          "references": [
+            "741"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "207_1566_1567",
+          "question": "Hvilke eksempler har vi på talende våpen i norske kommunevåpen?",
+          "prediction": "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring.",
+          "references": [
+            "Porsgrunn med porsblomst, Moland med en dobbeltsparre som ligner bokstaven M, og Ringerike med en ring"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "474_1960_1962",
+          "question": "Hvorfor har Bane Nor tegnet et tredje alternativ for traseen mellm Råde og Fredrikstad?",
+          "prediction": "Fordi grunnen er veldig bløt, og de ønsket å flytte traséen mer mot vest hvor det er mer fjell.",
+          "references": [
+            "Det er bløtt i Østfold. Veldig bløtt. Noen steder er det også nesten umulig å finne fast grunn"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.27027027027027023
+        },
+        {
+          "query_id": "79_618_619",
+          "question": "Hvem ble av Sveriges riksdag utnevnt til tronfølger etter kong Karl XIII?",
+          "prediction": "Jean Baptiste Bernadotte (Karl Johan)",
+          "references": [
+            "Jean Baptiste Bernadotte"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.7499999999999999
+        },
+        {
+          "query_id": "555_2462_2470",
+          "question": "Når sier Morten Augensen at søket kan fortsette?",
+          "prediction": "Tidligst torsdag morgen.",
+          "references": [
+            "tidligst torsdag morgen"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "302_3137_1758",
+          "question": "Hvordan synes Warholm det er å vinne?",
+          "prediction": "Ufattelig vanskelig",
+          "references": [
+            "gøy"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "625_2911_2919",
+          "question": "Hvordan har amerikanske vaksinemotstandere forsøkt å påvirke den pågående vaksinasjonskampanjen?",
+          "prediction": "Ved å drukne myndighetenes nettsider med informasjon.",
+          "references": [
+            "De drukner myndighetenes nettsider med informasjon, materiale kommunikasjonsminister Tupai beskriver som tøys"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.4210526315789474
+        },
+        {
+          "query_id": "668_3835_3689",
+          "question": "Hvordan tenker Trump han kan omgå konflikten med Kongressen?",
+          "prediction": "Ukjent.",
+          "references": [
+            "ved å erklære unntakstilstand"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "117_915_916",
+          "question": "Hva sammenliknes i BMI?",
+          "prediction": "Vekt og høyde",
+          "references": [
+            "vekt og høyde"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "80_629_630",
+          "question": "Hva gjorde den syvende koalisjonen etter slaget ved Waterloo?",
+          "prediction": "Koalisjonsstyrkene invaderte Frankrike og gjeninnsatte kong Ludvig XVIII.",
+          "references": [
+            "invaderte Frankrike og gjeninnsatte kong Ludvig XVIII"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.9333333333333333
+        },
+        {
+          "query_id": "188_2653_1270",
+          "question": "Hvordan har den private aktøren Avantor prioritert å bygge i Nydalen?",
+          "prediction": "Høyt og tett.",
+          "references": [
+            "høyt og tett"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "593_2710_2718",
+          "question": "Hvem er talsperson for Sea Watch?",
+          "prediction": "Ruben Neugebauer og Giorgia Linardi",
+          "references": [
+            "Giorgia Linardi"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.5714285714285715
+        },
+        {
+          "query_id": "191_1457_1458",
+          "question": "Når ble Eärnil II valgt til konge av Gondor?",
+          "prediction": "I år 1945 i det tredje tidevervet.",
+          "references": [
+            "i år 1945 i det tredje tidevervet"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "93_720_721",
+          "question": "Når ble Blodveien bygget?",
+          "prediction": "Under andre verdenskrig",
+          "references": [
+            "under andre verdenskrig"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "150_770_778",
+          "question": "Hva forsikrer Emmanuel Macron om?",
+          "prediction": "Macron forsikrer at Trump stiller seg bak G7-gruppens tiltak for å bekjempe skogbrannene i Amazonas.",
+          "references": [
+            "at Trump stiller seg bak gruppens tiltak for å bekjempe de pågående skogbrannene i Amazonas"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.8000000000000002
+        },
+        {
+          "query_id": "72_568_569",
+          "question": "Hva kalles Bådø på nordsamisk?",
+          "prediction": "Budejju",
+          "references": [
+            "Budejju"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "85_661_662",
+          "question": "Hvem var sekretær i Europabevegelsen fra 1970-1973?",
+          "prediction": "Haakon Lie",
+          "references": [
+            "Lie"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666
+        },
+        {
+          "query_id": "188_2651_1268",
+          "question": "Hvem er nestleder i Nordre Aker bydelsutvalg?",
+          "prediction": "Ukjent.",
+          "references": [
+            "Ingeborg Briseid Kraft"
+          ],
+          "exact_match": 0.0,
+          "f1": 0.0
+        },
+        {
+          "query_id": "114_891_892",
+          "question": "Hvilken leir rømte Vrba og vennen hans fra?",
+          "prediction": "Auschwitz",
+          "references": [
+            "Auschwitz"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        },
+        {
+          "query_id": "203_1541_1542",
+          "question": "Hva kjøpte Francisco Solano López da han var i Europa?",
+          "prediction": "Betydelige mengder våpen og forsyninger.",
+          "references": [
+            "betydelige mengder våpen og forsyninger"
+          ],
+          "exact_match": 1.0,
+          "f1": 1.0
+        }
+      ]
+    }
+  ]
+}

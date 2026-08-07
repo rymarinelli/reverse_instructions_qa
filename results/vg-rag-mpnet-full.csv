@@ -1,0 +1,2 @@
+model,corpus,queries,mrr,recall@1,recall@5,recall@10,embed_s,search_s
+mpnet-multi,30300,30300,0.2093,0.1601,0.2748,0.3252,3123.7,4.06

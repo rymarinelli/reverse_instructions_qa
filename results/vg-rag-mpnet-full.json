@@ -1,0 +1,20 @@
+{
+  "dataset": "zrmarine/vg-rag-benchmark",
+  "generated_at": "2026-08-03T07:45:21.596413+00:00",
+  "top_k": 10,
+  "results": [
+    {
+      "model": "mpnet-multi",
+      "num_corpus": 30300,
+      "num_queries": 30300,
+      "embed_seconds": 3123.680230138001,
+      "search_seconds": 4.055997732999458,
+      "mrr": 0.2093271255696986,
+      "recall_at_k": {
+        "1": 0.16006600660066006,
+        "5": 0.2747854785478548,
+        "10": 0.3252145214521452
+      }
+    }
+  ]
+}

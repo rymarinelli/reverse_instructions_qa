@@ -1,0 +1,455 @@
+{
+  "dataset": "vg-rag",
+  "judge_model": "claude-haiku-4-5-20251001",
+  "generated_at": "2026-08-03T03:05:35.785485+00:00",
+  "num_judged": 50,
+  "judgments": [
+    {
+      "query_id": 163537,
+      "question": "Hvem ble sparket fra stillingen sin tilknyttet det Østerrikske Skiforbundet?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "leaks_answer_verbatim",
+        "ambiguous"
+      ],
+      "rationale": "The article discusses a man being fired from the Austrian ski association but never identifies him by name, making the question unanswerable despite verbatim phrasing."
+    },
+    {
+      "query_id": 17632,
+      "question": "Hva skjedde med Cees Spil (22) etter hoppet fra Storseisundbrua?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly details Spil's injuries after the jump: back pain, tailbone trauma (couldn't sit for two weeks), jaw clenching causing tongue bite, and safely reaching shore."
+    },
+    {
+      "query_id": 167051,
+      "question": "Hvor mange har blitt arrestert i forbindelse med dobbeltdrapet i Marokko?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that 4 men were suspected of the murders and 9 additional persons were arrested, totaling at least 13 people arrested in connection with the double murder in Morocco."
+    },
+    {
+      "query_id": 63415,
+      "question": "- Hva handler dette om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question asks what the article is about in general terms, and the article clearly addresses the competitive and stressful study environment among law students in Norway, including concerns about grade focus, knowledge-hoarding, and workplace misconceptions."
+    },
+    {
+      "query_id": 7098,
+      "question": "Hva var den viktigste nyheten i denne artikkelen?",
+      "match_score": 3,
+      "answerable_from_article": true,
+      "issues": [
+        "too_generic"
+      ],
+      "rationale": "The article contains multiple hockey game updates but lacks a clear central narrative or identified \"main news,\" making it difficult to definitively answer what the most important news is without interpretation."
+    },
+    {
+      "query_id": 152250,
+      "question": "Hva er hovedårsaken til at Rangers taper kampen?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article describes what happened in the game (score progression and goals) but does not provide explicit analysis of the main reason why Rangers lost; it only shows that Devils scored many goals."
+    },
+    {
+      "query_id": 136298,
+      "question": "Hva skjedde med flyet?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly describes what happened to the plane: it was caught by wind while being towed and rolled toward a cliff, and was later towed to the runway."
+    },
+    {
+      "query_id": 123831,
+      "question": "Hvilken bilmodell ble ikke solgt i november?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge",
+        "ambiguous"
+      ],
+      "rationale": "The question asks which car model was NOT sold in November, but the article only discusses models that WERE sold (i3, Toyota, VW, e-Golf, Hyundai Ioniq), not models that weren't sold, making this unanswerable from the provided text."
+    },
+    {
+      "query_id": 50495,
+      "question": "Hva er navnet på mannen som tok seg inn i Lopez' hus og ble fengslet der?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article describes the incident and the man's actions but never provides his name, only referring to him as \"den 49 år gamle mannen\" (the 49-year-old man)."
+    },
+    {
+      "query_id": 11747,
+      "question": "Hvilken forbrytelse ble William Balfour funnet skyldig i?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that William Balfour was found guilty of three murders (drapene), directly answering the question about what crime he was convicted of."
+    },
+    {
+      "query_id": 44143,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet spør hva artikkelen handler om, og artikkelen fokuserer klart på en mistenkelig brann ved en islamsk kostskole i London, potensielt motivert av hat-kriminalitet i kjølvannet av soldatmordet."
+    },
+    {
+      "query_id": 142164,
+      "question": "Når skjedde bryllupet til ordfører Roald Aga Haug?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses Roald Aga Haug's views on conducting weddings but contains no information about when his own wedding occurred."
+    },
+    {
+      "query_id": 127952,
+      "question": "Hvem har rett, de som mener au pair-ordningen bør avskaffes eller de som mener den bør beholdes?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "too_generic",
+        "off_topic"
+      ],
+      "rationale": "The question asks for a normative judgment about who is \"right\" regarding au pair abolition, but the article only presents one family's personal perspective defending the system, not a balanced analysis of both positions."
+    },
+    {
+      "query_id": 3790,
+      "question": "Hvor mange barn får den helseundersøkelsen de har krav på?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge",
+        "ambiguous"
+      ],
+      "rationale": "The article discusses problems with health checks not being conducted properly, but does not provide a specific number or percentage of children who actually receive their entitled health examinations."
+    },
+    {
+      "query_id": 141681,
+      "question": "Hvor mye dyrere blir det for Oslo-borgere å få hentet søppelet etter at kommunen har tatt over etter Veireno-skandalen?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that the waste collection fee will increase by 10.4% in 2018, corresponding to an annual increase of 326 kroner for a 140-liter container, directly answering the question about cost increases for Oslo residents."
+    },
+    {
+      "query_id": 118922,
+      "question": "Hva betyr det for Lübbe at hesten Donatello tok sølv for henne i Paralympics i dag?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states Lübbe's emotional reaction to winning silver with Donatello, describing it as \"skikkelig rått og langt over mine forventninger\" and explaining her mental strength as key to the victory, plus the context of Mina Skogheim's tragic story and how meaningful the achievement is."
+    },
+    {
+      "query_id": 131015,
+      "question": "Hva er egentlig sannheten om Jesus?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic",
+        "too_generic"
+      ],
+      "rationale": "The question asks for \"the truth about Jesus\" in an existential sense, but the article uses a biblical anecdote about Jesus and Pilatus only as a springboard to discuss the philosophical distinction between truth and facts, not to provide substantive information about Jesus himself."
+    },
+    {
+      "query_id": 113900,
+      "question": "I hvilken delstat skjedde drapene som ble omtalt i artikkelen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen nevner eksplisitt flere ganger at drapene skjedde i delstaten Maryland, og spesifiserer Baltimore som stedet hvor offeret ble funnet kvalt og nedgravd i en park."
+    },
+    {
+      "query_id": 39389,
+      "question": "Hvilket land kommer Madonna fra?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses Madonna's activities in Malawi but does not mention her country of origin."
+    },
+    {
+      "query_id": 6090,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet er en direkte meta-spørsmål om artikkelen selv. Artikkelen handler klart om Martin Østerdals svar på kritikk fra VGs kommentator Astrid Meland rettet mot LNU, der han gjendriver påstander om ekskludering av organisasjoner, feilinformasjon om departementet og anklager om dårlig kontroll."
+    },
+    {
+      "query_id": 141369,
+      "question": "Hva er Nord-Koreas fulle navn?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses Nord-Korea extensively but never provides its full official name, requiring outside knowledge to answer."
+    },
+    {
+      "query_id": 72107,
+      "question": "I hvilken idrett foregår mix-stafetten i Östersund?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states in the first sentence that the mix-relay (mix-stafett) takes place in the sport of biathlon (skiskyting), making this question clearly and specifically answerable."
+    },
+    {
+      "query_id": 77991,
+      "question": "Hvilket dyr hadde mannen i Moss festet en sementblokk til?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen eksplisitt beskriver at mannen festet en sementblokk (også omtalt som betongblokk/betongrør) til hunden Lucas."
+    },
+    {
+      "query_id": 124516,
+      "question": "Hvem foreslo å bytte ut styrelederen i Stortingets menneskerettighetskontor?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the presidium (presidentskapet) proposed Therese Steen as new chair of NIM's board, directly answering the question about who proposed changing the board chair."
+    },
+    {
+      "query_id": 134343,
+      "question": "Hvem var det som slo Casper Ruud ut av French Open?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Maxime Janvier eliminated Casper Ruud from French Open qualifying with a 6-7, 4-6 victory."
+    },
+    {
+      "query_id": 43226,
+      "question": "Hva er årsaken til at bilen mistet bremsene?",
+      "match_score": 3,
+      "answerable_from_article": true,
+      "issues": [
+        "ambiguous"
+      ],
+      "rationale": "The article states the cause was likely a technical fault (\"teknisk svikt\"), but does not specify what technical problem caused the brake failure."
+    },
+    {
+      "query_id": 90867,
+      "question": "Hvor mange nordmenn i året reiser ut i verden på ferie?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses trends in Norwegian travel patterns and mentions increased bookings and fuller flights, but provides no specific statistics or numbers about how many Norwegians travel abroad annually."
+    },
+    {
+      "query_id": 163215,
+      "question": "Hva er Kari Aalvik Grimsbøs posisjon på Györs målvaktlag?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Aalvik Grimsbø is part of Győr's three-person goalkeeper team (målvaktsteam), and the coach confirms he values having her as part of this setup."
+    },
+    {
+      "query_id": 133545,
+      "question": "Hva ble resultatet til slutt?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [
+        "ambiguous"
+      ],
+      "rationale": "The article clearly describes the final score (Real Madrid 2-1 Atlético Madrid in the second leg, advancing to the final), but the question \"What was the final result?\" is ambiguous without context about which match/score is being asked about (aggregate, second leg, first leg, or tournament outcome)."
+    },
+    {
+      "query_id": 27364,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question \"What does the article cover?\" is directly answerable from the article, which clearly discusses a cross-country skiing race where Therese Johaug won ahead of Marit Bjørgen, with extensive quotes and results provided."
+    },
+    {
+      "query_id": 8042,
+      "question": "Amadou Bagayoko og Mariam Doumbia er kjent for et samarbeid som forener tradisjonell ørkenrock med hvilke moderne musikkretninger?",
+      "match_score": 3,
+      "answerable_from_article": true,
+      "issues": [
+        "too_generic"
+      ],
+      "rationale": "The article mentions their music is \"more rock-oriented\" and rooted in \"African desert blues tradition,\" but doesn't explicitly list modern music genres their work combines with traditional desert rock."
+    },
+    {
+      "query_id": 123657,
+      "question": "Hvor gammel er den eldste personen som er født i Norge?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic",
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses NAV's digitalization of payment messages and does not contain any information about the oldest person born in Norway or anyone's age."
+    },
+    {
+      "query_id": 125043,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet er rett fram og artikkelen behandler nettopp dette temaet: avgang av Mah-Rukh Ali som distriktsredaktør i NRK Buskerud og konflikter knyttet til hennes lederskap."
+    },
+    {
+      "query_id": 185836,
+      "question": "I hvilken sammenheng ble en 18-åring bundet til en lyktestolpe med kjetting og utsatt for vold?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet er direkte besvart i artikkelen: en 18-åring ble bundet til en lyktestolpe med kjetting og utsatt for vold i en sak om alvorlig vold i ungdomsmiljøet i Oslo, hvor fornærmede ble angrepet med diverse gjenstander og hadde frykt for sitt eget liv."
+    },
+    {
+      "query_id": 140148,
+      "question": "Hvorfor tror du at noen velger å stemme på Miljøpartiet De Grønne?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article directly addresses why voters choose MDG, focusing on disagreement with Norwegian oil policy rather than climate fanaticism, and mentions voters from Ap and Venstre switching to MDG, but the question asks \"why do you think\" which invites personal speculation beyond what the article explicitly justifies."
+    },
+    {
+      "query_id": 73599,
+      "question": "1. Hvem er trener for Chelsea?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states José Mourinho's current role as Chelsea trainer in multiple places, most clearly in his coaching history (2013-nå) and throughout the text."
+    },
+    {
+      "query_id": 109564,
+      "question": "Hvem er nominert til Gullrutens publikumspris?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly lists all nominees for Gullruten's publikumspris (audience award), naming nine specific individuals and their programs."
+    },
+    {
+      "query_id": 26486,
+      "question": "Hva er Karzais posisjon på ICG?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly answers the question by detailing Karzai's position on ICG: he views their reports as politically motivated, considers their activities harmful to Afghanistan's national interests, and threatens investigative action against them."
+    },
+    {
+      "query_id": 110820,
+      "question": "Når ble spørsmålet stilt, hvem stilte spørsmålet og hvilket lag vant kampen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic",
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses expert predictions about upcoming matches but does not identify when/who asked the question or provide results of completed matches."
+    },
+    {
+      "query_id": 23035,
+      "question": "Hvem av de fire siktede drepte Tom Raymond Hansen?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "ambiguous"
+      ],
+      "rationale": "The article mentions four suspects but does not specify which one actually shot Hansen, only that a 20-year-old confessed to the shooting without naming him individually among the four."
+    },
+    {
+      "query_id": 169247,
+      "question": "Hva handler denne artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question asks what the article is about, which is directly answerable: it covers a criminal case against a teacher accused of sexual abuse of students, including charges related to child exploitation material."
+    },
+    {
+      "query_id": 98433,
+      "question": "Hva handlet artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet er svært generelt, men artikkelen handler klart om en håndballkamp mellom Norge og Puerto Rico i VM hvor Norge vant 39-13, og dekker alle hovedpunkter som kunne forventes i et slikt spørsmål."
+    },
+    {
+      "query_id": 40092,
+      "question": "Hvilket år ble Robin van Persie årets spiller i England?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly lists in the historical records that Robin van Persie won PFA Player of the Year in 11/12 (2011/12 season)."
+    },
+    {
+      "query_id": 36148,
+      "question": "Hva er tittelen på denne artikkelen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The article does not contain a title or headline; the question asks for a title that is not present in the provided text."
+    },
+    {
+      "query_id": 137222,
+      "question": "Hva skjedde i leiligheten der en kvinne ble siktet for å ha tatt livet av sin ektemann?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article provides detailed information about what happened in the apartment, including that a man was stabbed to death by a woman (his wife), that their two teenage sons were present, and that one son called police around 23:30."
+    },
+    {
+      "query_id": 43456,
+      "question": "Hva er prisen for å leie Kronprinsparets hytte på Flatholmen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states the rental price as 11,000 kroner per month or 130,000 for a year, directly answering the question."
+    },
+    {
+      "query_id": 141383,
+      "question": "Hvem er Morgan Kane-gründer?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that Ryan Wiik founded WR Entertainment, the company created to film Kjell Hallbing's Morgan Kane books."
+    },
+    {
+      "query_id": 145909,
+      "question": "Hvor mange land kan nås av Nord-Koreas missiler?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Stoltenberg says North Korea's missiles can reach \"every country\" including USA and Europe, though some uncertainty remains about technical capabilities."
+    },
+    {
+      "query_id": 115177,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question \"What is the article about?\" is a generic overview question that is directly and comprehensively answerable from the article, which clearly discusses Daimler's autonomous bus demonstration in Amsterdam and autonomous vehicle technology development."
+    },
+    {
+      "query_id": 112715,
+      "question": "Hva heter det franske landslaget i fotball sin landslagstrener?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly names Didier Deschamps as the French national team coach (\"landslagssjefen Didier Deschamps\"), directly answering the question."
+    }
+  ]
+}

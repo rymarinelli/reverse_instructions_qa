@@ -1,0 +1,2 @@
+model,corpus,queries,mrr,recall@1,recall@5,recall@10,embed_s,search_s
+e5-small,30300,30300,0.3869,0.3147,0.4824,0.5428,3662.4,2.89

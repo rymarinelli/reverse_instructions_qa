@@ -1,0 +1,33 @@
+{
+  "dataset": "vg-rag",
+  "corpus_size": "full (30300/30300)",
+  "results": [
+    {
+      "model": "nb-sbert",
+      "corpus": 30300,
+      "queries": 30300,
+      "mrr": 0.19,
+      "recall@1": 0.1427,
+      "recall@5": 0.2523,
+      "recall@10": 0.3032
+    },
+    {
+      "model": "e5-small",
+      "corpus": 30300,
+      "queries": 30300,
+      "mrr": 0.3869,
+      "recall@1": 0.3147,
+      "recall@5": 0.4824,
+      "recall@10": 0.5428
+    },
+    {
+      "model": "mpnet-multi",
+      "corpus": 30300,
+      "queries": 30300,
+      "mrr": 0.2093,
+      "recall@1": 0.1601,
+      "recall@5": 0.2748,
+      "recall@10": 0.3252
+    }
+  ]
+}

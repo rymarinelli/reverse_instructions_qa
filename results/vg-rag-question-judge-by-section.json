@@ -1,0 +1,1064 @@
+{
+  "dataset": "vg-rag",
+  "judge_model": "claude-haiku-4-5-20251001",
+  "generated_at": "2026-08-03T03:22:51.959075+00:00",
+  "num_judged": 109,
+  "judgments": [
+    {
+      "query_id": 71081,
+      "question": "Hvem ringte og slo alarm?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that \"Det var noen fra jaktlaget som ringte og slo alarm\" (it was someone from the hunting party who called and raised the alarm), directly answering the question.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 170454,
+      "question": "Hva sier den fullstendige teksten i artikkelen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [
+        "leaks_answer_verbatim"
+      ],
+      "rationale": "The question asks for the complete text in the article, which is trivially answerable since the entire article is provided, but the question offers no actual analytical or informational value and simply asks to repeat the source material verbatim.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 70514,
+      "question": "Hva heter den nåværende statsministeren i Luxembourg som insisterte på at landets attraktive skatteavtaler er lovlige?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Luxembourg's current prime minister Xavier Bettel insisted that the country's attractive tax agreements are legal, directly answering the question.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 146387,
+      "question": "Hva var de to tidligere medlemmene av Addictologi Akademiet utsatt for?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly details what two former members (Niklas Misund and Katharina Ruberg) experienced: repeated unwanted visits at work and home by academy-affiliated persons after leaving in October, along with broader patterns of social control, public humiliation, privacy invasion, and family pressure reported by former members.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 27426,
+      "question": "Hva heter journalisten som ble truet av Hussain?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly names Nina Johnsrud from Dagsavisen as one of the two journalists threatened by Hussain.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 7631,
+      "question": "Hva heter den nye lederen i Norsk Målungdom?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions the new leader's first name (Sture) and background but never provides his last name, making it impossible to fully answer the question from the article alone.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 115021,
+      "question": "Hvem rekrutterte terroristen i Nice?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that Bouhlel was recruited by an Algerian recruiter who reached him through relatives in Nice, approximately two weeks before the attack, though the recruiter is not named.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 13857,
+      "question": "Hva står Tvedt for?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "ambiguous",
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions what Tvedt stands for (extreme views, racism, prejudice) but does not explain what the acronym \"Tvedt\" stands for, which appears to be what the question is asking.",
+      "group": "nyheter"
+    },
+    {
+      "query_id": 21397,
+      "question": "Hvor lenge har bokseren André Ward vært ubeseiret?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article states Ward has won all 25 professional fights so far, providing a specific answer to how long he has remained unbeaten as a professional boxer.",
+      "group": "sport"
+    },
+    {
+      "query_id": 159551,
+      "question": "Hva var det Gjert Ingebrigtsen egentlig mente i videoen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly explains what Gjert Ingebrigtsen actually meant by clarifying the misquoted statement - he said they \"maybe go against\" the Norwegian sports model while being rooted in Norwegian tradition, not that they are \"against\" it.",
+      "group": "sport"
+    },
+    {
+      "query_id": 47074,
+      "question": "Hvem scoret kampens eneste mål?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Clarios scored the only goal of the match (\"Clarios i fin posisjon og scoret kampens eneste mål på overtid\").",
+      "group": "sport"
+    },
+    {
+      "query_id": 98151,
+      "question": "Hvem er en av håndballjentene?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly names multiple handball players including Nora Mørk, Stine Bredal Oftedal, Heidi Løke, Linn Jørum Sulland, and Kari Aalvik Grimsbø, directly answering the question about who one of the handball girls is.",
+      "group": "sport"
+    },
+    {
+      "query_id": 2234,
+      "question": "Hva slags informasjon er nødvendig for å svare på spørsmålet?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The question asks what information is needed to answer a question, but no specific question to answer is provided - it's a meta-question about methodology rather than a factual question about the article's content.",
+      "group": "sport"
+    },
+    {
+      "query_id": 29163,
+      "question": "Hvilket parti var det beste Carlsen spilte i London?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Carlsen's best game in the tournament was against Polgár, which he himself confirms at the press conference.",
+      "group": "sport"
+    },
+    {
+      "query_id": 91289,
+      "question": "Hva heter artikkelen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The article does not have a title/headline provided, making the question unanswerable from the given text.",
+      "group": "sport"
+    },
+    {
+      "query_id": 140176,
+      "question": "Hva bør fokus være i høst for å få resultater?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses the question by clearly stating that results are most important, and specifically recommends winning three of four matches this fall as the focus for achieving results.",
+      "group": "sport"
+    },
+    {
+      "query_id": 182644,
+      "question": "Hva mener programlederen i artikkelen med at Lech er i \"faresonen\"?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly explains that \"faresonen\" refers to the elimination danger zone in the competition—Lech mentions being in it \"a couple of times,\" noting surprise the first time because judges seemed satisfied, realizing it's not guaranteed progression.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 128172,
+      "question": "Hva er tittelen på nyhetsartikkelen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The question asks for the title of the news article, but no title is provided in the article text itself.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 46250,
+      "question": "Hvem er Paris Jackson?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly identifies Paris Jackson as Michael Jackson's daughter and provides extensive biographical context about her life circumstances, mental health crisis, and family relationships.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 8943,
+      "question": "(1 pt) Hvor mange treff tror du den norske filmduoen har fått på YouTube-videoen sin om to dager?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question directly quotes the article's final paragraph where Larsen explicitly estimates 6-7 million views within two days, making it clearly and specifically answerable from the source.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 93310,
+      "question": "Hva er bakgrunnen for at Tone Damli (27) og Markus Foss (32) ønsker å rive et hus de kjøpte i sommer?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions they decided to tear down and rebuild instead of renovating, but does not explain the underlying reasons or background for this decision.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 124812,
+      "question": "I følge denne artikkelen, hvor mange seere fulgte «Farmen»-finalen på TV 2 søndag?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states multiple viewer figures for the Farmen finale: 942,000 on average watched the entire finale, 1,165,000 watched part two, and 1,225,000 watched the dramatic conclusion when Laila Lochert was crowned winner.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 51425,
+      "question": "Hva handler låten om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states the song is about animal sounds (\"revelyder\"), specifically what a fox says, making it directly and clearly answerable from the text.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 116988,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet spør hva artikkelen handler om, og artikkelen er eksplisitt om NRKs nye sesong av «QuizDan» med detaljer om programformat, endringer, og Dan Børge Akerøs utviklingsarbeid.",
+      "group": "rampelys"
+    },
+    {
+      "query_id": 7381,
+      "question": "Hva er grunnen til at Altinn ikke har fungert?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states Altinn was down due to a serious security breach found in a login component used globally for 10 years, which had to be removed from the system.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 12016,
+      "question": "Hva er et elektronisk skattekort?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article comprehensively explains what an electronic tax card is, describing the system where employers retrieve tax cards electronically from the tax authority instead of workers submitting physical ones.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 5771,
+      "question": "Hvor mye vil du bruke på oppussing i år?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "This is a personal question directed at the reader (\"du\"), while the article is a survey report about general trends in Norwegian home renovation spending, not individual predictions.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 2639,
+      "question": "Hvor mye koster mobbeofferet i erstatning?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the victim was awarded 927,000 kroner in damages by Agder lagmannsrett, with breakdown details provided.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 5408,
+      "question": "Hva mener Buraas må gjøres for at boligprisene i byene ikke skal stige ytterligere?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly and extensively quotes Buraas's views on what must be done to prevent further housing price increases: improved infrastructure, a housing minister, 30-year planning, and better long-term planning in the housing market.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 10983,
+      "question": "Hvem sjekket at det var brukt både faglærte elektrikere og rørleggere, og at de jobbet svart?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Anette Glemmestad \"hentet inn en ekstern elektriker\" (hired an external electrician) who discovered the use of unqualified electricians and a roofer working illegally.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 8062,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question asks what the article is about, and the article clearly covers EU's introduction of new price caps for roaming calls, SMS, and data traffic from July 1st, with specific details about the new rates and implications for Norwegian consumers and operators.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 463,
+      "question": "Hvilket land er det billigste ferielandet?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states \"Tyrkia er fortsatt det billigste ferielandet\" in the opening sentence, directly answering the question about which country is the cheapest holiday destination.",
+      "group": "dinepenger"
+    },
+    {
+      "query_id": 55864,
+      "question": "Hvordan går det med småflyet i filmen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article is a detailed film review of \"Fly\" that explicitly describes the main character's journey - the small plane dreams of bigger tasks and faster speeds, participates in a world race, and ultimately succeeds, with the message being to follow your dreams.",
+      "group": "film"
+    },
+    {
+      "query_id": 63947,
+      "question": "Hva heter filmen til Bob Hoskins fra 1980 som gjorde ham til en stjerne?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Hoskins gained star status (\"stjernestatus\") after his role as a gangster in the 1980 film \"The Long Good Friday,\" directly answering the question.",
+      "group": "film"
+    },
+    {
+      "query_id": 45090,
+      "question": "Hva kan være grunnen til at bordellmamma Dagmar blir fremstilt som en slags omsorgsfull mamma for sine «callgirls»?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly explains Dagmar's dual nature as both a caring mother figure and a ruthless businesswoman, showing how she attracts young girls like Iris with luxurious enticements while maintaining control over them.",
+      "group": "film"
+    },
+    {
+      "query_id": 20610,
+      "question": "Hvem er Sarah Polleys biologiske far?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions Sarah Polley found her biological father in 2007 and made a film about it, but never reveals his identity or name.",
+      "group": "film"
+    },
+    {
+      "query_id": 5272,
+      "question": "Hvem spiller Alexander Skarsgård mot i filmen «Melancholia»?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions Skarsgård played in \"Melancholia\" but does not specify who he acted against in that film.",
+      "group": "film"
+    },
+    {
+      "query_id": 23021,
+      "question": "Hva slags karakteristikk er filmen «Bridemaids»?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article provides detailed characterization of the film as loud, irreverent, comedic with high energy, crude dialogue, and physical comedy typical of the genre.",
+      "group": "film"
+    },
+    {
+      "query_id": 7362,
+      "question": "Hva er Hennie begeistret for?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states Hennie is enthusiastic about Mark Wahlberg and fascinated by him, saying he is someone he looks up to and finds fantastic.",
+      "group": "film"
+    },
+    {
+      "query_id": 11018,
+      "question": "Hva heter Demi Moore på Twitter?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly states that Demi Moore changed her Twitter handle from @MrsKutcher to @justdemi, clearly answering the question.",
+      "group": "film"
+    },
+    {
+      "query_id": 5257,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question \"What is the article about?\" is directly and comprehensively answerable—the article is a game review of UFC Undisputed 3, covering gameplay mechanics, game modes, and overall impressions.",
+      "group": "spill"
+    },
+    {
+      "query_id": 10517,
+      "question": "Hva heter det nye «Trials»-spillet?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states the new Trials game is called «Trials Evolution» multiple times throughout the review.",
+      "group": "spill"
+    },
+    {
+      "query_id": 35209,
+      "question": "Hvor viktig er det for Sony at PS4-spill til en viss grad kan spilles på tvers av konsoller?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions cross-console play on Vita, phones, tablets, and web via cloud technology, but does not discuss Sony's assessment of how important this capability is strategically.",
+      "group": "spill"
+    },
+    {
+      "query_id": 3039,
+      "question": "Hva heter spillserien som Atlus og Persona Team står bak?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the team behind Catherine (which includes Atlus and Persona Team) also stands behind the \"Persona\" series, directly answering the question.",
+      "group": "spill"
+    },
+    {
+      "query_id": 8308,
+      "question": "Hva er det som mangler i Resident Evil: Operation Raccoon City?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen identifiserer spesifikt flere mangler: mangel på god historie, dårlig AI hos lagkamerater, problemer med auto-cover og manglende evne til å raskt dukke unna, generiske omgivelser, ytelsesproblempandler, og kritisk, online-multipiller-funksjonalitet som ikke fungerer ved lansering.",
+      "group": "spill"
+    },
+    {
+      "query_id": 26026,
+      "question": "Hvor mange satelitter må man ha for å få maksimal dekning av planeten?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses satellites in the context of the game XCOM as a gameplay mechanic, but does not provide technical information about real-world satellite coverage requirements for planetary coverage.",
+      "group": "spill"
+    },
+    {
+      "query_id": 26667,
+      "question": "Hvilken bil er beskrevet i teksten?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "ambiguous",
+        "too_generic"
+      ],
+      "rationale": "Spørsmålet er for vagt - teksten beskriver MANGE biler (Volvo, Tesla Roadster Sport, Pagani, Bugatti, Koeningsegg, Bugatti Veyron, etc.), ikke en spesifikk bil, og \"beskrevet\" er uklart.",
+      "group": "spill"
+    },
+    {
+      "query_id": 16201,
+      "question": "Hva har Funcom gjort nytt i The Secret World?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly details multiple innovations Funcom introduced in The Secret World, including the unique setting premise, faction system, ability-based character building without levels/classes, cosmetic-only equipment separation, and attempted PvP dynamics improvements.",
+      "group": "spill"
+    },
+    {
+      "query_id": 41576,
+      "question": "Hva er det egentlige første målet for Norwegians Dreamliner-satsing?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that the initial purpose of Norwegian's Dreamliner investment is to conduct technical checks and pilot training on European routes, with the Sonja Henie aircraft subsequently being deployed on long-haul routes to New York and Bangkok in July.",
+      "group": "reise"
+    },
+    {
+      "query_id": 61430,
+      "question": "Hva er navnet på spøkelsesflyplassen som er til salgs?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly names the airport as \"Ciudad Real Central Airport\" and refers to it as a \"spøkelsesflyplass\" (ghost airport), directly answering the question.",
+      "group": "reise"
+    },
+    {
+      "query_id": 22978,
+      "question": "Hva er tittelen på denne nyhetsartikkelen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article does not contain an explicit title/headline; the question asks for a title that is not present in the provided text.",
+      "group": "reise"
+    },
+    {
+      "query_id": 58837,
+      "question": "På hvilken måte har antall nordmenn som blir syke eller skadet i utlandet økt?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses how the number of Norwegians getting sick or injured abroad has increased: more Norwegians travel, travel farther and longer, and more seniors travel to high-risk destinations; also medical costs abroad have risen (10-20% increases cited for specific countries).",
+      "group": "reise"
+    },
+    {
+      "query_id": 9682,
+      "question": "Hvem er det som har en plan?",
+      "match_score": 3,
+      "answerable_from_article": true,
+      "issues": [
+        "ambiguous"
+      ],
+      "rationale": "The article mentions that Norwegian's information chief Åsa Larsson states \"we have a plan\" but refuses to disclose what the plan consists of, making the specific answer unclear despite the question being directly addressed.",
+      "group": "reise"
+    },
+    {
+      "query_id": 34126,
+      "question": "Hvor mange elever er rammet av skolestengingen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic",
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions that schools will be closed (skoler holde stengt) due to a snowstorm, but provides no specific information about the number of students affected.",
+      "group": "reise"
+    },
+    {
+      "query_id": 37728,
+      "question": "Når kan turister forvente at Kypros' økonomi er på fote igjen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses the immediate financial crisis on Cyprus and its impact on tourism, but contains no information about when the economy will recover.",
+      "group": "reise"
+    },
+    {
+      "query_id": 48419,
+      "question": "Hvor mange ganger har Nor-Way Bussekspress tidligere opplevd at passasjerer er innestengt i lasterommet?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [
+        "ambiguous"
+      ],
+      "rationale": "The article mentions \"flere lignende hendelser tidligere\" (several similar incidents before) but does not specify an exact number, making the answer somewhat ambiguous despite being directly addressed.",
+      "group": "reise"
+    },
+    {
+      "query_id": 25041,
+      "question": "Hva er det viktigste våpenet i kampen mot fattigdom?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [
+        "leaks_answer_verbatim"
+      ],
+      "rationale": "The article directly quotes Bono stating \"Det viktigste våpenet i kampen mot fattigdom er teknologi,\" making the answer explicitly available verbatim from the source.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 47866,
+      "question": "Hvilket norsk språk snakkes det om i brødteksten?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic",
+        "ambiguous"
+      ],
+      "rationale": "The article is a product review of waterproof cameras and does not discuss or mention any specific Norwegian language variety or dialect.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 9715,
+      "question": "Hva er hovedforskjellen i utseendet mellom HTC One S og HTC One X?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses appearance differences, specifically mentioning that HTC One S has a unibody metal chassis with a metal cover on the back, while HTC One X lacks such covers, and the One S has a smaller 4.3\" screen versus One X's 4.7\" screen.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 2632,
+      "question": "Hvor mange megapiklser har bildebrikken i Samsung NX200?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the Samsung NX200 has a new 20.3 megapixel CMOS image sensor, directly answering the question.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 28575,
+      "question": "Hva synes VGs filmanmelder om Sonys utvalg av 4K-filmer?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly contains VG film critic Øystein David Johansen's views on Sony's 4K film selection, calling most of it \"ræl\" (rubbish) except for Taxi Driver.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 37213,
+      "question": "Hva heter det raske mobilnettet som den nye mobiltelefonen kan bruke?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Samsung Galaxy S4 \"støtter alle kjente varianter av det nye og lynraske mobilnettet 4G\" (supports all known variants of the new and fast mobile network 4G), directly answering the question about what fast mobile network the new phone can use.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 30741,
+      "question": "Hva var den mest solgte julegaven i Norge i 2012?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artiklen spesifiserer eksplisitt at nettbrett, særlig iPad, var den mest solgte julegaven i Norge i 2012, med konkrete salgsdata fra flere elektronikkjeder.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 58250,
+      "question": "Hvor lang bindingstid ønsker Forbrukerombudet at mobil-, TV- og bredbåndsmarkedet skal ha?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Forbrukerombudet wants maximum binding time in the mobile, TV and broadband market to be no longer than six months.",
+      "group": "teknologi"
+    },
+    {
+      "query_id": 44102,
+      "question": "Hvem arrangerte litteraturfestivalen Reine Ord?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly identifies Wiggo Andersen as the person behind Reine Ord (ildsjelen bak Reine Ord), and provides detailed context about how he started the festival.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 897,
+      "question": "Hva skjedde med Mark Read på flyet fra Oslo til London?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly and extensively describes what happened to Mark Read on the flight from Oslo to London: he experienced a sudden attack with eye-rolling, loss of bodily sensation, and loss of speech, requiring medical assistance from a female doctor passenger until landing.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 9012,
+      "question": "I hvilken by i USA jobber Reinert «Ray Kay» Olsen?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions Olsen works in Los Angeles and shoots videos there, but does not explicitly state which US city he works in.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 58919,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question asks what the article is about, and the article clearly describes Backstreet Boys' comeback tour to Norway with specific dates and venue information.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 34244,
+      "question": "Ifølge hvilket livssyn er Margaret Berger fascinert av?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen oppgir eksplisitt at Margaret Berger er fascinert av buddhismen som livssyn, og inkluderer hennes egne ord om dette.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 40626,
+      "question": "Hva er det som irriterer Tone Damli Aaberge?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states what irritates Tone Damli Aaberge: \"Hva er det folk driver med? Fy faen, det irriterer meg\" - referring to people's voting choices in the Idol elimination.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 22749,
+      "question": "Hva slags musikkvideo skal Stephen Ackles spille inn?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions Ackles recorded a music video for the first time but does not specify what kind/genre of music video it is.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 64437,
+      "question": "Hvem er den kjente østerrikske artisten?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly identifies Tom Neuwirth (performing as Wurst) as an Austrian artist participating in Eurovision, directly answering the question about the famous Austrian artist.",
+      "group": "musikk"
+    },
+    {
+      "query_id": 93302,
+      "question": "Hva er hovedtemaet for artikkelen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article's main theme is clearly the Volkswagen diesel scandal and its implications for diesel vehicle taxation and environmental policy in Norway, which is directly and thoroughly addressed throughout.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 94730,
+      "question": "Hvor mye strøm kan en Mac levere til USB 3.0 portene?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions that some Apple computers can deliver more power than standard USB specifications allow, but never specifies the actual amperage or wattage for USB 3.0 ports on Mac computers.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 124230,
+      "question": "Hvor mange elbiler ble det solgt i Norge i november 2016?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article discusses trends and context around EV sales in November 2016 but does not provide the specific total number of electric cars sold that month.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 146332,
+      "question": "Hva er verdien av et gavekort som koster penger?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "ambiguous",
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions that some gift cards cost money but does not explain what the value of such a card is or how its value is determined.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 102718,
+      "question": "Hvor mye plass er det i bagasjerommet på VW Tiguan?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen angir eksplisitt at bagasjerommet på nye Tiguan er 615 liter, hvilket direkte besvarer spørsmålet.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 70399,
+      "question": "Hva er hyttas offisielle navn?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states the official name of the hut is \"Bivacco Gervasutti,\" mentioned multiple times throughout the text.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 79571,
+      "question": "Hva handler artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The question asks what the article is about, which is directly and clearly answerable: it covers a measles case imported to Norway, contact tracing efforts, vaccination status, and recent measles outbreaks.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 113439,
+      "question": "Hvor mange Teslaeiere har tatt med bilen på ferie?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly states that 87 percent of Tesla owners answered that they have taken the car on vacation.",
+      "group": "forbruker"
+    },
+    {
+      "query_id": 13371,
+      "question": "Hvor mange liter bensin kan en slik scooter kjøre på én liter?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the Piaggio MP3 Hybrid LT 300 scooter \"can drive up to 60 km with one liter of petrol,\" directly answering the question.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 38416,
+      "question": "I hvilken by ligger det et stort universitet som er kjent for sin forskning på genteknologi?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The article is a car review about the Mercedes GL and has no connection to universities or genetic research.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 29136,
+      "question": "Hvem skal betale for utbyggingen av ny E6 mellom Frya og Sjoa?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that the funding will be split fifty-fifty between the state and toll money, with a minister explicitly confirming this arrangement.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 14379,
+      "question": "Hva er kreosot?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions kreosot but only in context of it dripping from wooden bridges; it does not define or explain what kreosot is.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 34925,
+      "question": "Hvor mange millimeter lange er piggene på rallybilen til Mads Østberg?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that the spikes on Mads Østberg's rally car are seven millimeters long.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 1070,
+      "question": "Hvor mye mer salt er det i vannet i enkelte innsjøer i 2014 sammenlignet med 2005?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article mentions salt pollution increased between 2005 and 2014 but provides no specific quantitative measure of how much salt increased.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 23695,
+      "question": "Hvor mange versjoner av Beetle Bobla er det produsert til sammen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikelen oppgir eksplisitt at den første åpen Boble-modellen (Type 15) ble produsert i 300.000 eksemplarer frem til 1980, som direkte besvarer spørsmålet om antall versjoner produsert totalt.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 31962,
+      "question": "Når ble den syvende generasjonen av Chevrolets Corvette vist frem for offentligheten for første gang?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states the seventh generation Corvette was previewed in Detroit and debuted at NAIAS \"later that day,\" matching the question about its first public presentation.",
+      "group": "bil-og-motor"
+    },
+    {
+      "query_id": 14189,
+      "question": "Bloomberg ønsker å begrense størrelsen på sukkerholdige drikker man kan kjøpe på serveringssteder i New York. Hva er grunnen til at han ønsker å gjøre dette?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states Bloomberg's reason: \"Formålet er å begrense den galopperende fedmeepidemien i landet\" (the purpose is to limit the rampant obesity epidemic in the country).",
+      "group": "helse"
+    },
+    {
+      "query_id": 23156,
+      "question": "Øvelsen hofteløft kan utføres med beina plassert på en lavere benk og med beina utstrekt slik at det blir lengre avstand mellom hoftene og benken. Hvilken av disse variantene er mest effektiv for å styrke musklene i korsryggen?",
+      "match_score": 2,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article describes how to perform hip lifts but does not compare the effectiveness of different variants (feet on lower bench vs. extended legs) for strengthening lower back muscles.",
+      "group": "helse"
+    },
+    {
+      "query_id": 11289,
+      "question": "Hvor gamle kan barn som kan overleve være?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly states that babies at the Obstetric Department survive at 23 weeks of age and that approximately half of fetuses born at 23 weeks are saved.",
+      "group": "helse"
+    },
+    {
+      "query_id": 54023,
+      "question": "I hvilken grad har snus hatt en positiv effekt på folkehelsen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses the question through extensive discussion of researcher Karl Erik Lund's conclusion that snus has had a net positive effect on public health by drawing smokers away from more dangerous smoking, supported by SIRUS research findings.",
+      "group": "helse"
+    },
+    {
+      "query_id": 55978,
+      "question": "Hva tjente Herlof Nilssen i 2011?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article explicitly states that Herlof Nilssen had an income of nearly 2.1 million kroner in the previous year (which is 2011 based on context), providing a specific and directly answerable response.",
+      "group": "helse"
+    },
+    {
+      "query_id": 9184,
+      "question": "Hvor mange prosent flere rebuser løste menn som hadde en promille på rundt 0,75 enn de som ikke hadde drukket alkohol?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly states that men with ~0.75 BAC solved \"nesten 40 prosent flere\" (nearly 40 percent more) brain teasers than those who didn't drink alcohol, which directly answers the question.",
+      "group": "helse"
+    },
+    {
+      "query_id": 17800,
+      "question": "I hvilken grad var det forsvarlig å kansellere ambulanseoppdraget?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses whether cancelling the ambulance dispatch was justified by detailing the specific circumstances, the patient's reassurance about the dose, his medical history of similar calls, and subsequent investigation findings that conclude it was not defensible practice.",
+      "group": "helse"
+    },
+    {
+      "query_id": 31004,
+      "question": "Hva er tittelen på denne artikkelen?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [
+        "leaks_answer_verbatim"
+      ],
+      "rationale": "The article does not contain an explicit title, making the question unanswerable from the text itself, though the content clearly concerns \"Årets medlem 2012\" which could serve as the implicit title.",
+      "group": "helse"
+    },
+    {
+      "query_id": 7419,
+      "question": "Hvilken av rettene er Lise Finckenhagen ekspert på?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The article mentions Lise Finckenhagen writes about food weekly but never specifies which specific dishes or cuisines she is expert on.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 15956,
+      "question": "Hvor høye er dieselprisene?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The question asks about diesel prices, but the article is about shrimp prices and only mentions high diesel prices as a contributing factor without specifying actual diesel price levels.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 516,
+      "question": "Hvilket av disse uttrykkene er en metafor?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The question asks to identify which expression is a metaphor, but the article is a food/recipe column with no explicit discussion of metaphors or literary devices.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 61190,
+      "question": "Hvor mange nordmenn foretrekker å spise pinnekjøtt på julaften?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen oppgir eksplisitt at 30 prosent nordmenn foretrekker pinnekjøtt på julaften, samt ytterligere detaljerte statistikker om regional og kjønnsbetinget fordeling.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 54553,
+      "question": "Hva var det forskerne opererte med feil grenseverdier da de publiserte opplysninger om for høyt innhold av tungmetallet kadmium i økologiske grønnsaker i et spesielt jordsmonn?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen eksplisitt forklarer at forskerne opererte med feil grenseverdier da de ikke tok høyde for at grenseverdien for kadmium i storkonsum vekster som potet og gulrot er regulert høyere (0,1 mg/kg) enn i øvrige grønnsaker (0,05 mg/kg).",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 8753,
+      "question": "Hvem sier at tacoen må være så komplisert?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "off_topic"
+      ],
+      "rationale": "The question asks who says tacos must be complicated, but the article contains no such claim or assertion from any named source.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 1926,
+      "question": "Hva er tittelen på artikkelen?",
+      "match_score": 1,
+      "answerable_from_article": false,
+      "issues": [
+        "requires_outside_knowledge"
+      ],
+      "rationale": "The article contains no title; it is a wine review column by Edvard Skramstad with no headline provided, making the question unanswerable from the given text.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 3771,
+      "question": "Hva er en lenke?",
+      "match_score": 4,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article specifically defines and discusses 'lenke' (links) in the context of brewery websites and product tests, particularly regarding Berentsen's complaint about not being allowed to place links on their website.",
+      "group": "mat-og-drikke"
+    },
+    {
+      "query_id": 2365,
+      "question": "Hva handler denne artikkelen om?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Spørsmålet ber om tema for artikkelen, som artikelen tydelig behandler: israelsk sikkerhetskommer rundt terrorfare på grunn av Iran-atomsituasjonen, sikkerhet rundt Oslo-synagogen, og debatt om iransk atomvåpenprogram.",
+      "group": "ukjent"
+    },
+    {
+      "query_id": 38597,
+      "question": "Hva skjedde i Torshov bingohall?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article clearly describes a violent attack at Torshov bingo where multiple assailants attacked people, resulting in two injuries, and a pistol was seized at the scene.",
+      "group": "ukjent"
+    },
+    {
+      "query_id": 13275,
+      "question": "Hvor lenge kan en alvorlig syk gjøre det å spille frisk?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article directly addresses this question when psychiatrist Randi Rosenqvist responds to the exact query posed by lawyer Mette Yvonne Larsen, providing a detailed answer about the duration and feasibility of faking serious mental illness.",
+      "group": "ukjent"
+    },
+    {
+      "query_id": 11923,
+      "question": "Hva kan avisen fortelle om mannens kriminelle rulleblad?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "Artikkelen gir detaljert informasjon om mannens kriminelle rulleblad, inkludert seks domfellelser (vold mot tjenestemann, mishandling, seksuell krenkelse), påstander om ti lovbrudd (voldtektsforsøk mot barn, ransforsøk, trusler), og at han ikke møtte opp i rettssaken sin.",
+      "group": "ukjent"
+    },
+    {
+      "query_id": 131096,
+      "question": "Hva kan Carswells resignasjon bety for UKIP som parti?",
+      "match_score": 5,
+      "answerable_from_article": true,
+      "issues": [],
+      "rationale": "The article thoroughly discusses Carswell's resignation and its multiple consequences for UKIP, including financial losses (£200,000), membership morale, leadership credibility, and the party's ability to compete against new rival parties.",
+      "group": "mangler-seksjon"
+    }
+  ]
+}
