@@ -203,11 +203,13 @@ def main(argv: list[str] | None = None) -> int:
     retrieval = json.loads(Path(args.retrieval).read_text())
 
     metadata_by_id = None
+    corpus = None
     if not args.no_subtopic:
-        from .data import load_vg_rag_metadata
+        from .data import load_vg_rag_metadata, vg_rag_corpus_stats
 
-        print("Loading vg-rag-benchmark metadata for sub-topic labels...")
+        print("Loading vg-rag-benchmark metadata for sub-topic labels and corpus stats...")
         metadata_by_id = load_vg_rag_metadata()
+        corpus = vg_rag_corpus_stats()
 
     report = {
         "table3_retrieval": retrieval["results"],
@@ -215,8 +217,29 @@ def main(argv: list[str] | None = None) -> int:
         "large_sample": large_sample_stats(judgments_large, metadata_by_id),
         "layer11": layer11_stats(saturation, judgments_109),
     }
+    if corpus is not None:
+        report["corpus"] = corpus
 
     s109 = report["stratified_109"]
+    if corpus is not None:
+        print("\n=== Section 3 (corpus description) ===")
+        print(
+            f"  {corpus['n_articles']} articles, {corpus['n_distinct_class_combinations']} distinct "
+            f"class-tag combinations, published {corpus['published_range'][0][:10]} to "
+            f"{corpus['published_range'][1][:10]}"
+        )
+        print(
+            f"  {corpus['n_distinct_questions']} distinct questions; "
+            f"{corpus['n_records_with_duplicated_question']} records share a question "
+            f"({100 * corpus['n_records_with_duplicated_question'] / corpus['n_articles']:.1f}%); "
+            f"most common appears {corpus['most_common_question']['count']}x"
+        )
+        ceil = corpus["recall_ceiling"]
+        print(
+            f"  duplicate-induced ceilings: R@1<={ceil['1']:.3f} R@5<={ceil['5']:.3f} "
+            f"R@10<={ceil['10']:.3f} MRR@10<={corpus['mrr10_ceiling']:.3f}"
+        )
+
     print("\n=== Table 3 (full-corpus retrieval; from committed results) ===")
     for r in report["table3_retrieval"]:
         print(f"  {r['model']:12s} R@1={r['recall@1']:.3f} R@5={r['recall@5']:.3f} R@10={r['recall@10']:.3f} MRR={r['mrr']:.3f}")

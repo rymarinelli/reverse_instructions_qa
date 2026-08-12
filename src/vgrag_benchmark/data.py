@@ -110,6 +110,47 @@ def load_vg_rag_metadata(cache_dir: str | None = None) -> dict[int, dict]:
     return metadata
 
 
+def vg_rag_corpus_stats(cache_dir: str | None = None) -> dict:
+    """Corpus-level descriptive statistics quoted in paper Sections 3 and 3.2.
+
+    Includes the duplicate-question accounting. Because identical question
+    strings embed identically, every member of a duplicate group gets the
+    same ranking, so at most one of them can place its own article first:
+    the achievable R@k is capped at sum(min(group_size, k)) / n_questions,
+    and MRR@10 at sum over each group of the first min(m, 10) reciprocal
+    ranks. These ceilings sit far above any measured score but bound what
+    the benchmark can ever report.
+    """
+    from collections import Counter
+
+    from datasets import load_dataset
+
+    ds = load_dataset(DATASET_ID, split="train", cache_dir=cache_dir)
+    n = len(ds)
+    question_counts = Counter(ds["question"])
+    section_counts = Counter((row.split(",")[0] or "ukjent") for row in ds["classes"])
+    most_common_question, most_common_count = question_counts.most_common(1)[0]
+
+    return {
+        "n_articles": n,
+        "n_distinct_ids": len(set(ds["id"])),
+        "n_distinct_urls": len(set(ds["url"])),
+        "n_distinct_class_combinations": len(set(ds["classes"])),
+        "section_counts": dict(section_counts.most_common()),
+        "published_range": [min(ds["published"]), max(ds["published"])],
+        "n_distinct_questions": len(question_counts),
+        "n_records_with_duplicated_question": sum(m for m in question_counts.values() if m > 1),
+        "most_common_question": {"text": most_common_question, "count": most_common_count},
+        "recall_ceiling": {
+            str(k): sum(min(m, k) for m in question_counts.values()) / n for k in (1, 5, 10)
+        },
+        "mrr10_ceiling": sum(
+            sum(1 / (rank + 1) for rank in range(min(m, 10))) for m in question_counts.values()
+        )
+        / n,
+    }
+
+
 def load_norquad_answers(split: str = "validation", cache_dir: str | None = None) -> dict[str, list[str]]:
     """Map NorQuAD question id -> list of acceptable gold answer strings.
 
