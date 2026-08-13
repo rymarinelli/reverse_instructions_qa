@@ -1,0 +1,331 @@
+% !TeX spellcheck = en_US
+% !TeX program=pdflatex
+% !BIB program=biber
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Options for the class:
+% 'fullpaper' if you are submitting a 6-page paper or
+% 'abstract' if you are submitting a 2-page extended abstract.
+% 'review' (is the default) will anonymize the submission (for full papers) and will add the review line numers.
+% 'final' will add a mandatory footer on the titlepage which must contain the correct volume.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\documentclass[fullpaper,final]{nldl}
+\documentclass[fullpaper]{nldl}
+%\documentclass[abstract]{nldl}
+
+\paperID{42}
+%\confYear{2042}
+%\confNum{42}
+\vol{V}
+
+%% Math
+\usepackage{mathtools}
+
+% Figures
+\usepackage{graphicx}
+
+% Float discipline: at most ONE float at the top and ONE at the bottom of
+% each column, so body text always flows between floats. Relaxed size
+% fractions prevent tall floats from being deferred to the end.
+\setcounter{topnumber}{1}
+\setcounter{bottomnumber}{1}
+\setcounter{totalnumber}{2}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+
+%% Tables
+\usepackage{booktabs}
+
+%% Lists
+\usepackage{enumitem}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\renewcommand{\thealgorithm}{\arabic{algorithm}}
+
+%% Code
+\usepackage{listings}
+\lstset{
+  basicstyle=\small\ttfamily,
+  breaklines,
+}
+
+% References
+\addbibresource{references.bib}
+
+% Links and hyperlinks
+\usepackage{hyperref}
+\usepackage{url}
+\hypersetup{
+  pdfusetitle,
+  colorlinks,
+  linkcolor = BrickRed,
+  citecolor = NavyBlue,
+  urlcolor  = Magenta!80!black,
+}
+
+\title{Model Interrogation: A Reverse Instruction Approach}
+\author[1]{John Doe\thanks{Corresponding Author.}}
+\author[1,2]{Jane Doe}
+\affil[1]{Affiliation 1}
+\affil[2]{Affiliation 2}
+\affil[ ]{\texttt{\{john.doe, jane.doe\}@affiliation.com}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Norwegian media applications increasingly rely on text embeddings, yet there are limited benchmarks for evaluating embedding models on Norwegian media use cases, the most prominent use case being news retrieval. We apply the reverse instruction methodology to a corpus of 30\,300 Norwegian news articles, using NorMistral to synthetically generate one retrieval question per article. We qualitatively analyze the failure modes of the generated questions, quantify their quality and groundedness with an LLM-as-judge approach, and use the resulting question-article pairs as a full-corpus retrieval benchmark for open embedding models. The generated questions also serve a second purpose: they support observability of the generator, since patterns in what it asks are informative about where its representations are weak. Lastly, in demonstrating the retrieval benchmark, the multilingual e5-small substantially outperforms the dominant Norwegian model nb-sbert-base, underscoring the need for domain-adapted Norwegian embedding models.
+\end{abstract}
+
+\section{Introduction}
+The Norwegian media industry is integrating AI into workflows and tools, including recommendation engines, editorial support, and automated fact retrieval pipelines. Each of these applications depends critically on text embeddings: dense vector representations that capture semantic meaning. They facilitate search across articles and support generative use cases. Despite this need, the Norwegian ecosystem lacks domain-adapted embedding models suitable for media use cases. The dominant open Norwegian embedding model, nb-sbert, has not been optimized for the retrieval tasks characteristic of news and journalism \cite{nbailab2022sbert}. Multilingual models perform across languages but remain suboptimal for language specific use cases. This is especially true for Norwegian, due to the resource constrained availability of corpora and other data sources for model development.
+
+The objective of this work is to facilitate model development via the creation of new benchmarks, which remain the fundamental constraint for developing successful Norwegian embedding models. An encompassing benchmark allows for an orientation of efforts and coordination in the Norwegian ecosystem. By facilitating requirements gathering with media and establishing Key Performance Indicators, the aim is to establish common criteria for evaluation that determine progress and align the needs of all parties: civil society consuming media, the media disseminating content with models, and the development of next generation models.
+
+Reverse instructions is a methodology defined in \cite{koksal-etal}, in which a model is used to synthetically generate a question for each entry in a corpus. The data used in this work is derived from \cite{navjord2023beyond} and comprises news articles from various sources. The objective of this work is to use reverse instructions to enhance the dataset from \cite{navjord2023beyond} and to explore an alternative use of the methodology for investigating models. The model of interest is NorMistral; it is one of the most significant Norwegian language models \cite{samuel2025small}. Using NorMistral to generate questions creates a QA dataset that can be used to evaluate retrieval quality of Norwegian embedding models, but it also provides an opportunity to observe biases or weaknesses in the generator itself through the nature of the questions it produces.
+
+Formally, we pursue two research questions:
+\begin{enumerate}
+    \item How can NorMistral be used to augment existing benchmarks to support question-answer evaluation?
+    \item How can reverse instructions be applied to increase the observability of models through analysis of the questions generated?
+\end{enumerate}
+
+\section{Literature Review}
+Retrieval-Augmented Generation (RAG) is introduced by \textcite{lewis2020rag}. RAG combines a non-parametric retrieval component with a generative model to address the knowledge limitations of LLMs. In the original formulation, a retriever fetches the top-$k$ relevant passages from a corpus, which are then provided as context to a generative model. This architecture is performant on knowledge-intensive tasks including QA and fact verification, outperforming classical formulations \cite{lewis2020rag}.
+
+Since then, the RAG paradigm has grown more complex. \textcite{gao2023rag} construct a comprehensive taxonomy of RAG pipelines, distinguishing between Naive, Advanced, and Modular RAG. Advanced RAG leverages pre-retrieval query rewriting, post-retrieval context compression, and fine-tuned retrievers; Modular RAG relies on more flexible components and system composition. A significant limitation of RAG systems is that they may retrieve indiscriminately and poison the context with merely prevalent information, degrading generation quality. \textcite{asai2023selfrag} designed Self-RAG to combat this concern: it trains a model to adaptively retrieve on demand using reflection tokens, enabling the model to decide at inference time whether to retrieve, evaluate, or critique its own outputs. Self-RAG significantly outperforms standard RAG on open-domain QA and fact verification.
+
+On the retrieval side, RAG systems have progressed toward hybrid architectures that combine sparse and dense retrieval. Sparse models such as BM25 depend on lexical matching and excel at named-entity queries, while dense models capture semantic similarity, handling paraphrasing and vocabulary mismatch. SPLADE \cite{formal2021splade} bridges the gap by training a sparse model to perform learned query and document expansion via a masked language model head, combining the efficiency of inverted indexes with semantic generalization. Rank fusion methods such as RRF \cite{cormack2009rrf} combine sparse and dense ranked lists without requiring score calibration, making them robust to scale differences between retrieval systems.
+
+Evaluation of embedding models across retrieval, classification, and similarity tasks is standardized through the MTEB benchmark \cite{muennighoff2023mteb}, which provides a unified leaderboard enabling systematic comparison. However, there are limitations in the current evaluation paradigm: the quality of the underlying benchmarks remains circumspect, since MTEB's data collection largely adopts a lineage of datasets without significant vetting. To create more grounded and defensible benchmarking for Norwegian, and for the media use case in particular, there is a gap in the evaluation of models and embeddings that should be addressed to empower Norwegian media.
+
+Moving beyond embedding models, RAG benchmarking encounters analogous limitations, and existing benchmarks do not address Norwegian media retrieval. RAGBench \cite{friel2024ragbench} provides 100k examples across five industry domains with the TRACe framework for explainable multi-dimensional scoring, finding that a fine-tuned RoBERTa outperforms LLM-as-judge approaches for evaluation. NoMIRACL \cite{thakur2024nomiracl} decomposes RAG robustness into hallucination rate on non-relevant retrievals and error rate on relevance across 18 typologically diverse languages; however, Norwegian is not among the target languages. DRAGOn \cite{chernogorskii2026dragon} builds a dynamic, regularly updated RAG benchmark on Russian news using knowledge-graph based automatic question generation with LLM-as-judge metrics. CUS-QA \cite{libovicky2025cusqa} demonstrates that LLM performance drops significantly on locally grounded regional knowledge in Czech, Slovak, and Ukrainian, and that traditional string-overlap metrics correlate poorly with human judgment outside of named-entity answer formats. For Norwegian specifically, NorEval \cite{mikhailov2025noreval} establishes a 35-task evaluation benchmark built from native Norwegian sources with parallel coverage of Bokm\aa l and Nynorsk, but it targets general language understanding rather than RAG-specific concerns of retrieval quality, faithfulness, or grounding. On the deployment side, the EBU AI Benchmarking Group's Tech Report 093 \cite{ebu2025tr093} asserts that traditional fixed-dataset benchmarking is inadequate for newsroom RAG, and that Public Service Media require use-case oriented evaluation aligned with freshness, source grounding, editorial control, and regulatory constraints. The intersection of dynamic news evaluation, natively Norwegian data, local knowledge grounding, and specific requirements remains a gap that requires addressing.
+
+\section{Data}
+Figure~\ref{fig:pipeline} summarizes the data generation process. The prompt template in Figure~\ref{fig:template} is used with NorMistral to generate one question per article. The first aspect of the template is it establishes a role for the model to fill. In this instance, the role is that of an information retrieval expert designed to support RAG. The second part of the prompt is the task: it asks the model to generate a question based on the news article. The third section is arguably the most important: the constraints imposed upon the model. The constraints attempt to enforce that the model creates questions grounded in the article, and that questions are not overly vague, so as to establish a clear mapping between articles and generated questions.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Data.png}
+    \caption{Data generation and benchmarking pipeline.}
+    \label{fig:pipeline}
+\end{figure}
+
+\begin{figure}[b]
+    \centering
+    \includegraphics[width=\linewidth]{template.png}
+    \caption{Prompt template used in data generation.}
+    \label{fig:template}
+\end{figure}
+
+The source corpus consists of 30\,300 Norwegian news articles from VG published between 2012 and 2019, derived from the summarization dataset of \textcite{navjord2023beyond}. Each article carries editorial class tags (e.g., \emph{nyheter}, \emph{innenriks}); 1\,452 distinct tag combinations occur across the corpus, and article identifiers and URLs are unique. The first tag gives the section and the second, where present, the sub-topic; these tags enable the per-category and per sub-topic analyses in Section~\ref{sec:judge}. For each article, NorMistral-11B generates a candidate question from the title, ingress, and an excerpt of the body. Candidates are validated to be interrogative and of a minimum length, yielding one paired question per article, and each paired record retains the question, article, class tags, title, and URL for downstream use.
+
+When reviewing the generated data qualitatively, several failure modes are observed; these are summarized in Figure~\ref{fig:generation}. The most significant issue is that questions tended to be too vague, or require information from outside the article to answer. Although the constraints were designed to enforce grounding in the news article, they were not consistently adhered to by NorMistral. The model also referenced the prompt directly in question generation, despite adhering to other practices outlined in the constraints. Vagueness is also visible at the corpus level: 26\,812 of the 30\,300 question strings are distinct, and 3\,830 records (12.6\%) carry a question that also appears verbatim elsewhere in the corpus, the most frequent being \emph{``Hva handler artikkelen om?''} (``What is the article about?'') with 1\,703 occurrences.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Data_Generation.png}
+    \caption{Observed data generation issues, with examples.}
+    \label{fig:generation}
+\end{figure}
+
+\subsection{LLM as Judge}
+\label{sec:judge}
+To better understand these failures, an LLM-as-judge approach is applied to a subset of the generated questions. A stratified sample of 109 questions is reviewed using Claude Haiku 4.5 as the judge, following the rubric summarized in Table~\ref{tab:rubric1}. The sample draws 8 questions from each of the 13 populated sections, plus the 4 and 1 articles available under the two residual section labels. The judge scores how well each question matches its source article, determines whether it is answerable from the article alone, and flags any of the issues outlined in Figure~\ref{fig:generation}. Scoring on a scale of 1 to 5, the mean match score over the sample is 3.84. The judge marks 79 of the 109 questions answerable from the article alone; these average 4.81, while the 30 unanswerable questions average 1.30, so the sample mean is driven almost entirely by whether the article supports the question rather than by graded partial matches. The most frequent issue tag is \texttt{requires\_outside\_knowledge} (19 questions), followed by \texttt{off\_topic} (11) and \texttt{ambiguous} (6).
+
+Within the sample (Figure~\ref{fig:judge-categories}), food-and-drink questions produced the lowest-quality results (mean 2.38) and travel also scored poorly (2.88). However, health (4.50) and technology (4.38) scored consistently well. This suggests the model may have a stronger understanding of these categories, subject to two caveats: each section contributes only 8 judged questions, and the sections are very unevenly represented in the corpus itself. \emph{Nyheter} and \emph{sport} account for 15\,431 and 10\,235 articles, whereas \emph{mat-og-drikke} contains 14 articles in total, so the 8 judged food-and-drink questions cover most of that category's entire population rather than sampling a large one.
+
+\begin{table}[b]
+\centering
+\caption{LLM-as-judge rubric 1: question--article match.}
+\label{tab:rubric1}
+\small
+\begin{tabular}{@{}l l p{2.9cm}@{}}
+\toprule
+Field & Type & Description \\
+\midrule
+\texttt{match\_score} & int, 1--5 & 1 = unrelated / unanswerable from the article; 5 = clearly and specifically answerable from it \\
+\addlinespace
+\texttt{answerable\_} & bool & Can the question be answered using only the article? \\
+\texttt{from\_article} & & \\
+\addlinespace
+\texttt{issues} & tags & Any of the issues in Figure~\ref{fig:generation} \\
+\addlinespace
+\texttt{rationale} & string & One sentence explaining the score \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Judge_results_1.png}
+    \caption{Question--article match quality by category.}
+    \label{fig:judge-categories}
+\end{figure}
+
+A second judging pass uses a dual rubric (Table~\ref{tab:rubric2}) to measure question quality and groundedness separately, over 5\,277 questions drawn from the \emph{news} section. Separating the two axes distinguishes questions that are badly formed as text from questions that are well formed but unanswerable from their source article. This is the dominant failure mode identified in Figure~\ref{fig:generation}. The \emph{news} category, which is the largest section in the corpus, performs well: the share of answerable questions rises from 68.3\% in 2012 to 77.2\% in 2018, and the groundedness metric averages 3.92 in 2018 (Figure~\ref{fig:judge-years}). The rise is not monotone: the share dips in 2013 and 2016 relative to the preceding year, and falls back to 71.1\% in 2019. One possible explanation for the upward tendency over publication year is a shift in article style over time. If older articles are shorter or less self-contained, the generator has less grounded material to work from in general. We have not verified this against corpus-level article statistics, so it is presented as a hypothesis rather than a finding.
+
+\begin{table}[tb]
+\centering
+\caption{LLM-as-judge rubric 2: quality and groundedness.}
+\label{tab:rubric2}
+\small
+\begin{tabular}{@{}l l p{2.9cm}@{}}
+\toprule
+Field & Type & Description \\
+\midrule
+\texttt{quality\_score} & int, 1--5 & Is the question clear, specific, and well-formed as text, independent of the article? \\
+\addlinespace
+\texttt{groundedness\_} & int, 1--5 & Does the article contain what is needed to answer the question? \\
+\texttt{score} & & \\
+\addlinespace
+\texttt{answerable\_} & bool & Same as rubric 1 \\
+\texttt{from\_article} & & \\
+\addlinespace
+\texttt{issues} & tags & Same fixed tag set as rubric 1 \\
+\addlinespace
+\texttt{rationale} & string & Explains both scores \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{LLM-judge-2.png}
+    \caption{Quality and groundedness over publication year.}
+    \label{fig:judge-years}
+\end{figure}
+
+Observing the sub-categories of news (Figure~\ref{fig:judge-subtopics}), \emph{weather} (mean groundedness 4.41, $n=37$) and \emph{odd stories} (4.50, $n=16$) scored higher than other varieties of news, while \emph{international} (3.72, $n=1\,963$) and \emph{domestic news} (3.64, $n=2\,710$) scored similarly. Odd stories were often more answerable than other groupings, with 93.8\% of their questions marked answerable. The two leading sub-topics are, however, the two smallest, and their advantage is not tested for significance.
+
+\begin{figure}[b]
+    \centering
+    \includegraphics[width=\linewidth]{LLM-as-Judge-3.png}
+    \caption{Quality and groundedness by news sub-topic.}
+    \label{fig:judge-subtopics}
+\end{figure}
+
+\subsection{Benchmarking}
+The validated question-article pairs form a full-corpus retrieval
+benchmark: all 30\,300 articles are embedded as dense vectors, each of
+the 30\,300 generated questions is embedded at query time, and retrieval
+is performed over the entire pooled corpus by cosine similarity.
+Retrieval at this scale is deliberately demanding: for each query, the
+correct article must be distinguished from 30\,299 distractors drawn
+from the same publication, so lexical shortcuts help less than they
+would in smaller or more topically diverse pools.
+
+We evaluate three open sentence-embedding models. NB-SBERT is a
+Sentence-BERT model trained by the National Library of Norway on a
+Norwegian BERT backbone, tuned specifically for Norwegian semantic
+similarity and retrieval rather than cross-lingual use. e5-small is
+the small variant of Microsoft's E5 family, trained with a contrastive
+objective on large-scale weakly supervised text pairs as a
+general-purpose multilingual embedding model. mpnet-multi denotes the
+multilingual MPNet-based model
+(\texttt{paraphrase-multilingual-mpnet-base-v2}), which extends
+MPNet's pretraining objective to many languages via distillation and
+is a common baseline for cross-lingual sentence similarity.
+
+We report Recall@$k$ and mean reciprocal rank at 10 (MRR@10), computed
+per question over the ranked list induced by cosine similarity.
+Recall@$k$ records a binary hit when the true source article appears
+within the top $k$ positions, averaged over all 30\,300 questions. The
+three cutoffs represent increasingly relaxed criteria: R@1 requires the
+correct article to be ranked first, while R@5 and R@10 credit
+retrieval anywhere in the top 5 or 10, reflecting settings where
+several candidates are passed downstream to a reader model or a human.
+Since the metrics are nested by construction
+($\text{R@1} \leq \text{R@5} \leq \text{R@10}$), the gap between
+cutoffs is itself informative: a model whose R@1 approaches its R@10
+ranks the correct article first whenever it retrieves it at all,
+whereas a large gap indicates the correct article is found but buried
+several positions down. MRR@10 complements these fixed cutoffs with a
+continuous measure of ranking quality: each question contributes the
+reciprocal of the rank of its correct article ($1/r$) when that rank is
+within the top 10 and zero otherwise, so a first-rank retrieval scores
+1.0, second rank 0.5, and so on. Because this score decays sharply over
+the first few positions, MRR@10 is most sensitive to differences at the
+very top of the ranking, and two models with identical R@10 can differ
+substantially in MRR@10 if one consistently ranks the correct article
+higher within that window.
+
+The duplicate questions noted in Section~3 bound what any model can
+score here. Identical query strings induce identical embeddings and
+therefore identical rankings, so at most one member of each duplicate
+group can place its own article first. This caps R@1 at 0.885, R@10 at
+0.914, and MRR@10 at 0.894; the ceiling is far above the observed
+scores and so does not affect the comparison between models, but it
+should be borne in mind when the benchmark is used to track absolute
+progress.
+
+Results are shown in Table~\ref{tab:vgrag-full}. The multilingual
+e5-small substantially outperforms both NB-SBERT and mpnet-multi
+across all metrics, more than doubling R@1 (0.315 vs.\ 0.143) and
+MRR@10 (0.387 vs.\ 0.190) relative to NB-SBERT. Notably, the dominant
+open Norwegian embedding model performs worst, supporting the
+motivating claim that existing Norwegian embeddings are not adapted to
+news retrieval.
+
+
+\begin{table}[tb]
+\centering
+\caption{Full-corpus Retrieval}
+\label{tab:vgrag-full}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & R@1 & R@5 & R@10 & MRR@10 \\
+\midrule
+NB-SBERT              & 0.143 & 0.252 & 0.303 & 0.190 \\
+\textbf{e5-small}     & \textbf{0.315} & \textbf{0.482} & \textbf{0.543} & \textbf{0.387} \\
+mpnet-multi           & 0.160 & 0.275 & 0.325 & 0.209 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Exploratory Analysis}
+
+This exploratory analysis observes the mean L2 norm of layer-11 hidden-state activations in NorMistral-7B computed separately for Norwegian news articles from each of vg-rag-benchmark's sections. This appears in Figure~\ref{fig:activations}. For each article, the activation norms were averaged over tokens at layer 11. Twenty articles are sampled per section, except where the corpus holds fewer (\emph{mat-og-drikke} 14, \emph{spill} 13, and the residual \emph{ukjent} label 4). While the 11B model is used to generate questions, the 7B variety is used here for this lighter weight analysis.
+
+The categories differ reliably in activation magnitude (Kruskal-Wallis $H=42.87$, $p=4.7\times10^{-5}$); after Benjamini-Hochberg correction, \emph{sport} sits significantly below the pooled remainder ($p=0.002$) and \emph{helse} and \emph{forbruker} significantly above it ($p=0.024$ each). The aspect that is interesting is that the quality of the generated questions appears to track these activations: \emph{health} scores highest on both question quality (4.50) and mean activation norm (81.7), while \emph{food-and-drink} (2.38, 76.6) and \emph{travel} (2.88, 77.1) sit near the bottom of both. The association is directional rather than established. Across the 13 categories with both measurements, the correlation between mean match score and mean layer-11 norm is $\rho=0.48$ (Spearman, $p=0.10$; Pearson $r=0.50$, $p=0.08$), so neither test reaches significance at this number of categories, and individual categories dissent: \emph{sport} has the lowest norm despite a mid-range match score of 3.88, and \emph{forbruker} has the second-highest norm with a below-average 3.63.
+
+The layer profile is likewise more nuanced than a single-layer view suggests. Categories separate significantly at nearly every layer, but the relative dispersion of category means narrows from roughly 4\% of the mean at layer 2 to under 1\% by layer 20, while the absolute spread widens again in the final third of the stack. The correlation with question quality is confined to a band in the upper middle of the stack: it is negative at the embedding layer ($\rho=-0.72$), climbs through the middle layers to a peak of $\rho=0.77$ at layer 19 ($p=0.002$), and falls to approximately zero from layer 22 onward. Layer 11, plotted in Figure~\ref{fig:activations}, therefore sits on the rising flank rather than at the maximum. The differentiation between categories is real, but the layers at which it aligns with question quality form a narrow band rather than a monotone trend.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1.0\linewidth]{Activations.png}
+    \caption{Mean layer-11 activation norms in NorMistral-7B by article section.}
+    \label{fig:activations}
+\end{figure}
+
+\section{Discussion}
+Statistical analysis provides additional insight into both trials: the 109-question stratified sample and the larger 5,277-question synthetic sample. Questions are, on average, meaningfully grounded in their source articles at both sample sizes. In the 109-question sample, the mean question-article match score of 3.84 is significantly above the neutral score of 3 (one-sample t-test: $t=5.39$, $p=4.1\times10^{-7}$; Wilcoxon signed-rank: $p=1.6\times10^{-6}$). In the 5,277-question sample, both quality (mean 4.23, $t=99.0$, $p\approx 0$) and groundedness (mean 3.69, $t=31.6$, $p=4.8\times10^{-201}$) are significantly above 3, the neutral point on the scale. This suggests that NorMistral is able to generate valid questions that are useful for benchmarking.
+
+Category-level means of the rubric-1 match score show food/drink (2.38) and travel (2.88) articles producing the weakest question-article matches of the fourteen sections with at least four judged questions. Tested individually against the pooled remainder, both differences are nominally significant (Mann-Whitney: \emph{food-and-drink} $p=0.011$, \emph{travel} $p=0.015$), providing some evidence that NorMistral may lack capability in these areas. Given the number of sections examined, a Benjamini-Hochberg correction may be applied, yielding an adjusted p-value of 0.106 for each; a Bonferroni correction, which is more conservative, gives 0.157 and 0.212 respectively. A Kruskal-Wallis test across the sections gives $H=17.63$, $p=0.172$, so the omnibus test does not reject equality across sections. This suggests that while there may be a signal in NorMistral's ability to generate grounded questions for these categories, it should not be overstated; the food-and-drink estimate in particular rests on a section of only 14 articles.
+
+The temporal trend is suggestive. Groundedness scores for \emph{news} questions rise from 3.60 (2012) to a peak of 3.92 (2018) before falling to 3.71 (2019). A Mann-Kendall trend test on the 8 yearly means gives $\tau=0.57$ ($S=16$) and a p-value of 0.06; an ordinary least-squares fit over the same means gives a slope of 0.044 per year ($r=0.73$, $p=0.04$). The two tests disagree on which side of the conventional threshold the trend falls, which is itself a reason to treat the 8-year rise as a tendency rather than a result. Within \emph{news} sub-topics (\emph{domestic news}, $n=2\,710$; \emph{international news}, $n=1\,963$; \emph{opinions}, $n=499$), differences in mean groundedness are not significant despite the group sizes (Kruskal-Wallis $H=3.87$, $p=0.144$). This suggests substantial within-group variance that a coarse topic or year label alone does not explain.
+
+
+
+
+\section{Conclusion}
+This work addresses two research questions:
+
+\begin{enumerate}
+    \item RQ1: How can NorMistral be used to augment existing benchmarks to support question-answer evaluation?
+    \item RQ2: How can reverse instructions be applied to increase the observability of models through analysis of the questions generated?
+\end{enumerate}
+
+For RQ1, NorMistral is able to generate quality and grounded synthetic questions for question answer datasets. While there are limitations with the questions generated in that some may be too vague, analysis using LLM-As-Judge and subsequent statistical analysis provide greater confidence to the nature of the questions and their utility. The dataset is then used as a benchmark to evaluate the Norwegian embedding model and other comparative models demonstrating performance gaps.
+
+RQ2 is answered by analysis of the quality of the generated questions and the difference across categories. The statistical analysis suggests that NorMistral may be weaker in its representations of food and travel relative to the pooled remainder of sections, though neither difference survives correction for multiple comparisons and the omnibus test across sections is not significant. This may be investigated more closely by using mechanistic interpretability techniques. An analysis of activations suggests there may be a relationship between the generated questions and the learned representations of the model, though at 13 categories the correlation is directional and not statistically significant. An initial hypothesis is that reverse instructions may be acting akin to a shallow probe of the model. However, this requires additional investigation and is left to future work.
+
+\section{Reproduction}
+The repository for the project is found at  \url{https://anonymous.4open.science/r/reverse_instructions-0492/README.md}
+\printbibliography
+
+\end{document}

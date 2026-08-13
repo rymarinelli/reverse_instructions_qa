@@ -220,6 +220,103 @@
       "slope_per_year": 0.044463480354479425,
       "r": 0.7296257074239737,
       "p": 0.03993436454470889
+    },
+    "by_subtopic": {
+      "utenriks": {
+        "n": 1963,
+        "groundedness_mean": 3.718288334182374,
+        "quality_mean": 4.246561385634234,
+        "answerable_pct": 71.8288334182374
+      },
+      "innenriks": {
+        "n": 2710,
+        "groundedness_mean": 3.6428044280442804,
+        "quality_mean": 4.232472324723247,
+        "answerable_pct": 68.96678966789668
+      },
+      "meninger": {
+        "n": 499,
+        "groundedness_mean": 3.80561122244489,
+        "quality_mean": 4.124248496993988,
+        "answerable_pct": 75.55110220440882
+      },
+      "(none)": {
+        "n": 42,
+        "groundedness_mean": 3.642857142857143,
+        "quality_mean": 4.166666666666667,
+        "answerable_pct": 64.28571428571429
+      },
+      "sosiale-medier": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 3,
+        "answerable_pct": 100.0
+      },
+      "vaer": {
+        "n": 37,
+        "groundedness_mean": 4.405405405405405,
+        "quality_mean": 4.594594594594595,
+        "answerable_pct": 89.1891891891892
+      },
+      "dyrene": {
+        "n": 1,
+        "groundedness_mean": 1,
+        "quality_mean": 2,
+        "answerable_pct": 0.0
+      },
+      "utrolige-historier": {
+        "n": 16,
+        "groundedness_mean": 4.5,
+        "quality_mean": 4.1875,
+        "answerable_pct": 93.75
+      },
+      "okonomi": {
+        "n": 2,
+        "groundedness_mean": 3.5,
+        "quality_mean": 4.5,
+        "answerable_pct": 50.0
+      },
+      "usa": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 5,
+        "answerable_pct": 100.0
+      },
+      "bolig": {
+        "n": 1,
+        "groundedness_mean": 2,
+        "quality_mean": 5,
+        "answerable_pct": 0.0
+      },
+      "is": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 5,
+        "answerable_pct": 100.0
+      },
+      "branner": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 5,
+        "answerable_pct": 100.0
+      },
+      "religion": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 5,
+        "answerable_pct": 100.0
+      },
+      "vgs-matboers": {
+        "n": 1,
+        "groundedness_mean": 5,
+        "quality_mean": 2,
+        "answerable_pct": 100.0
+      }
+    },
+    "subtopic_kruskal_wallis_big3": {
+      "H": 3.871131503491167,
+      "df": 2,
+      "p": 0.1443425836502939
     }
   },
   "layer11": {
@@ -310,5 +407,44 @@
       "pearson_r": 0.49691508965360537,
       "pearson_p": 0.08407126731119906
     }
+  },
+  "corpus": {
+    "n_articles": 30300,
+    "n_distinct_ids": 30300,
+    "n_distinct_urls": 30300,
+    "n_distinct_class_combinations": 1452,
+    "section_counts": {
+      "nyheter": 15431,
+      "sport": 10235,
+      "rampelys": 3024,
+      "forbruker": 570,
+      "musikk": 305,
+      "reise": 242,
+      "bil-og-motor": 170,
+      "film": 111,
+      "helse": 73,
+      "teknologi": 60,
+      "dinepenger": 47,
+      "mat-og-drikke": 14,
+      "spill": 13,
+      "ukjent": 4,
+      "mangler-seksjon": 1
+    },
+    "published_range": [
+      "2012-01-01 07:29",
+      "2019-12-31 09:05"
+    ],
+    "n_distinct_questions": 26812,
+    "n_records_with_duplicated_question": 3830,
+    "most_common_question": {
+      "text": "Hva handler artikkelen om?",
+      "count": 1703
+    },
+    "recall_ceiling": {
+      "1": 0.8848844884488449,
+      "5": 0.9067326732673268,
+      "10": 0.9137293729372937
+    },
+    "mrr10_ceiling": 0.8943844229661064
   }
 }
